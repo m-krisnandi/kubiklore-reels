@@ -1,0 +1,1676 @@
+{
+  "totalDurationSec": 50.12,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 1,
+      "text": "You walked in for three-dollar milk, so why did you leave with forty dollars of snacks?",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.5,
+      "durationSec": 4.656,
+      "endSec": 5.156,
+      "visemes": []
+    },
+    {
+      "id": "line_02a_map",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 2,
+      "text": "Look at the store map.",
+      "wavFile": "line_02a_map.wav",
+      "startSec": 5.556,
+      "durationSec": 1.872,
+      "endSec": 7.428,
+      "visemes": []
+    },
+    {
+      "id": "line_02b_map",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 2,
+      "text": "Milk, eggs, and bread are always hidden at the very back wall.",
+      "wavFile": "line_02b_map.wav",
+      "startSec": 7.578,
+      "durationSec": 4.176,
+      "endSec": 11.754,
+      "visemes": []
+    },
+    {
+      "id": "line_03_leo",
+      "speaker": "leo",
+      "kind": "dialogue",
+      "listenerIds": [
+        "mina"
+      ],
+      "beat": 3,
+      "text": "Just grabbing milk. Oh, these chips are half off!",
+      "wavFile": "line_03_leo.wav",
+      "startSec": 12.204,
+      "durationSec": 4.752,
+      "endSec": 16.956,
+      "visemes": [
+        {
+          "tStart": 0,
+          "tEnd": 0.22,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.22,
+          "tEnd": 0.27,
+          "viseme": "L_N_T",
+          "openness": 0.239
+        },
+        {
+          "tStart": 0.27,
+          "tEnd": 0.374,
+          "viseme": "U",
+          "openness": 0.628
+        },
+        {
+          "tStart": 0.374,
+          "tEnd": 0.484,
+          "viseme": "L_N_T",
+          "openness": 0.21
+        },
+        {
+          "tStart": 0.484,
+          "tEnd": 0.599,
+          "viseme": "A",
+          "openness": 0.517
+        },
+        {
+          "tStart": 0.599,
+          "tEnd": 0.665,
+          "viseme": "M_B_P",
+          "openness": 0.058
+        },
+        {
+          "tStart": 0.665,
+          "tEnd": 0.762,
+          "viseme": "I",
+          "openness": 0.317
+        },
+        {
+          "tStart": 0.762,
+          "tEnd": 0.831,
+          "viseme": "L_N_T",
+          "openness": 0.385
+        },
+        {
+          "tStart": 0.831,
+          "tEnd": 0.879,
+          "viseme": "M_B_P",
+          "openness": 0.053
+        },
+        {
+          "tStart": 0.879,
+          "tEnd": 0.975,
+          "viseme": "I",
+          "openness": 0.501
+        },
+        {
+          "tStart": 0.975,
+          "tEnd": 1.045,
+          "viseme": "L_N_T",
+          "openness": 0.36
+        },
+        {
+          "tStart": 1.045,
+          "tEnd": 1.16,
+          "viseme": "O",
+          "openness": 0.58
+        },
+        {
+          "tStart": 1.16,
+          "tEnd": 1.21,
+          "viseme": "L_N_T",
+          "openness": 0.178
+        },
+        {
+          "tStart": 1.21,
+          "tEnd": 2.23,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.23,
+          "tEnd": 2.268,
+          "viseme": "L_N_T",
+          "openness": 0.247
+        },
+        {
+          "tStart": 2.268,
+          "tEnd": 2.341,
+          "viseme": "E",
+          "openness": 0.654
+        },
+        {
+          "tStart": 2.341,
+          "tEnd": 2.377,
+          "viseme": "L_N_T",
+          "openness": 0.339
+        },
+        {
+          "tStart": 2.377,
+          "tEnd": 2.45,
+          "viseme": "E",
+          "openness": 0.425
+        },
+        {
+          "tStart": 2.45,
+          "tEnd": 2.64,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.64,
+          "tEnd": 2.702,
+          "viseme": "L_N_T",
+          "openness": 0.271
+        },
+        {
+          "tStart": 2.702,
+          "tEnd": 2.815,
+          "viseme": "I",
+          "openness": 0.42
+        },
+        {
+          "tStart": 2.815,
+          "tEnd": 2.871,
+          "viseme": "M_B_P",
+          "openness": 0.026
+        },
+        {
+          "tStart": 2.871,
+          "tEnd": 2.929,
+          "viseme": "L_N_T",
+          "openness": 0.217
+        },
+        {
+          "tStart": 2.929,
+          "tEnd": 3.064,
+          "viseme": "A",
+          "openness": 1
+        },
+        {
+          "tStart": 3.064,
+          "tEnd": 3.123,
+          "viseme": "L_N_T",
+          "openness": 0.201
+        },
+        {
+          "tStart": 3.123,
+          "tEnd": 3.24,
+          "viseme": "E",
+          "openness": 0.601
+        },
+        {
+          "tStart": 3.24,
+          "tEnd": 3.298,
+          "viseme": "L_N_T",
+          "openness": 0.236
+        },
+        {
+          "tStart": 3.298,
+          "tEnd": 3.433,
+          "viseme": "A",
+          "openness": 0.898
+        },
+        {
+          "tStart": 3.433,
+          "tEnd": 3.492,
+          "viseme": "L_N_T",
+          "openness": 0.186
+        },
+        {
+          "tStart": 3.492,
+          "tEnd": 3.547,
+          "viseme": "F_V",
+          "openness": 0.119
+        },
+        {
+          "tStart": 3.547,
+          "tEnd": 3.683,
+          "viseme": "O",
+          "openness": 0.811
+        },
+        {
+          "tStart": 3.683,
+          "tEnd": 3.76,
+          "viseme": "F_V",
+          "openness": 0.141
+        },
+        {
+          "tStart": 3.76,
+          "tEnd": 4.752,
+          "viseme": "rest",
+          "openness": 0
+        }
+      ]
+    },
+    {
+      "id": "line_04_mina",
+      "speaker": "mina",
+      "kind": "dialogue",
+      "listenerIds": [
+        "leo"
+      ],
+      "beat": 3,
+      "text": "You don't even have a basket. Look how far the milk fridge is.",
+      "wavFile": "line_04_mina.wav",
+      "startSec": 17.256,
+      "durationSec": 3.936,
+      "endSec": 21.192,
+      "visemes": [
+        {
+          "tStart": 0,
+          "tEnd": 0.24,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.24,
+          "tEnd": 0.329,
+          "viseme": "I",
+          "openness": 0.4
+        },
+        {
+          "tStart": 0.329,
+          "tEnd": 0.429,
+          "viseme": "O",
+          "openness": 0.522
+        },
+        {
+          "tStart": 0.429,
+          "tEnd": 0.475,
+          "viseme": "L_N_T",
+          "openness": 0.368
+        },
+        {
+          "tStart": 0.475,
+          "tEnd": 0.58,
+          "viseme": "O",
+          "openness": 0.705
+        },
+        {
+          "tStart": 0.58,
+          "tEnd": 0.644,
+          "viseme": "L_N_T",
+          "openness": 0.322
+        },
+        {
+          "tStart": 0.644,
+          "tEnd": 0.735,
+          "viseme": "E",
+          "openness": 0.427
+        },
+        {
+          "tStart": 0.735,
+          "tEnd": 0.778,
+          "viseme": "F_V",
+          "openness": 0.18
+        },
+        {
+          "tStart": 0.778,
+          "tEnd": 0.869,
+          "viseme": "E",
+          "openness": 0.46
+        },
+        {
+          "tStart": 0.869,
+          "tEnd": 0.932,
+          "viseme": "L_N_T",
+          "openness": 0.206
+        },
+        {
+          "tStart": 0.932,
+          "tEnd": 1.038,
+          "viseme": "A",
+          "openness": 0.919
+        },
+        {
+          "tStart": 1.038,
+          "tEnd": 1.081,
+          "viseme": "F_V",
+          "openness": 0.126
+        },
+        {
+          "tStart": 1.081,
+          "tEnd": 1.181,
+          "viseme": "I",
+          "openness": 0.535
+        },
+        {
+          "tStart": 1.181,
+          "tEnd": 1.224,
+          "viseme": "M_B_P",
+          "openness": 0.043
+        },
+        {
+          "tStart": 1.224,
+          "tEnd": 1.33,
+          "viseme": "A",
+          "openness": 0.588
+        },
+        {
+          "tStart": 1.33,
+          "tEnd": 1.394,
+          "viseme": "L_N_T",
+          "openness": 0.184
+        },
+        {
+          "tStart": 1.394,
+          "tEnd": 1.485,
+          "viseme": "E",
+          "openness": 0.489
+        },
+        {
+          "tStart": 1.485,
+          "tEnd": 1.53,
+          "viseme": "L_N_T",
+          "openness": 0.216
+        },
+        {
+          "tStart": 1.53,
+          "tEnd": 2.12,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.12,
+          "tEnd": 2.17,
+          "viseme": "L_N_T",
+          "openness": 0.247
+        },
+        {
+          "tStart": 2.17,
+          "tEnd": 2.28,
+          "viseme": "U",
+          "openness": 0.416
+        },
+        {
+          "tStart": 2.28,
+          "tEnd": 2.35,
+          "viseme": "L_N_T",
+          "openness": 0.212
+        },
+        {
+          "tStart": 2.35,
+          "tEnd": 2.46,
+          "viseme": "O",
+          "openness": 0.873
+        },
+        {
+          "tStart": 2.46,
+          "tEnd": 2.56,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.56,
+          "tEnd": 2.604,
+          "viseme": "F_V",
+          "openness": 0.246
+        },
+        {
+          "tStart": 2.604,
+          "tEnd": 2.712,
+          "viseme": "A",
+          "openness": 0.864
+        },
+        {
+          "tStart": 2.712,
+          "tEnd": 2.779,
+          "viseme": "L_N_T",
+          "openness": 0.351
+        },
+        {
+          "tStart": 2.779,
+          "tEnd": 2.872,
+          "viseme": "E",
+          "openness": 0.538
+        },
+        {
+          "tStart": 2.872,
+          "tEnd": 2.916,
+          "viseme": "M_B_P",
+          "openness": 0.04
+        },
+        {
+          "tStart": 2.916,
+          "tEnd": 3.007,
+          "viseme": "I",
+          "openness": 0.309
+        },
+        {
+          "tStart": 3.007,
+          "tEnd": 3.072,
+          "viseme": "L_N_T",
+          "openness": 0.184
+        },
+        {
+          "tStart": 3.072,
+          "tEnd": 3.116,
+          "viseme": "F_V",
+          "openness": 0.116
+        },
+        {
+          "tStart": 3.116,
+          "tEnd": 3.163,
+          "viseme": "L_N_T",
+          "openness": 0.34
+        },
+        {
+          "tStart": 3.163,
+          "tEnd": 3.254,
+          "viseme": "I",
+          "openness": 0.33
+        },
+        {
+          "tStart": 3.254,
+          "tEnd": 3.319,
+          "viseme": "L_N_T",
+          "openness": 0.255
+        },
+        {
+          "tStart": 3.319,
+          "tEnd": 3.412,
+          "viseme": "E",
+          "openness": 0.427
+        },
+        {
+          "tStart": 3.412,
+          "tEnd": 3.503,
+          "viseme": "I",
+          "openness": 0.266
+        },
+        {
+          "tStart": 3.503,
+          "tEnd": 3.55,
+          "viseme": "L_N_T",
+          "openness": 0.202
+        },
+        {
+          "tStart": 3.55,
+          "tEnd": 3.936,
+          "viseme": "rest",
+          "openness": 0
+        }
+      ]
+    },
+    {
+      "id": "line_05a_mech",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 4,
+      "text": "Stores call this layout a forced path.",
+      "wavFile": "line_05a_mech.wav",
+      "startSec": 21.642,
+      "durationSec": 2.736,
+      "endSec": 24.378,
+      "visemes": []
+    },
+    {
+      "id": "line_05b_mech",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 4,
+      "text": "If milk sat by the door, you would pay three dollars and leave in seconds.",
+      "wavFile": "line_05b_mech.wav",
+      "startSec": 24.538,
+      "durationSec": 4.296,
+      "endSec": 28.834,
+      "visemes": []
+    },
+    {
+      "id": "line_05c_mech",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 4,
+      "text": "Putting it in the back forces you past snacks twice\u2014walking in, and walking out.",
+      "wavFile": "line_05c_mech.wav",
+      "startSec": 28.994,
+      "durationSec": 4.56,
+      "endSec": 33.554,
+      "visemes": []
+    },
+    {
+      "id": "line_06_hendra",
+      "speaker": "pak_hendra",
+      "kind": "dialogue",
+      "listenerIds": [
+        "leo",
+        "mina"
+      ],
+      "beat": 5,
+      "text": "Chips, cookies, soda, chocolates, plus your three-dollar milk\u2014forty-one fifty. Need a bag?",
+      "wavFile": "line_06_hendra.wav",
+      "startSec": 34.004,
+      "durationSec": 8.28,
+      "endSec": 42.284,
+      "visemes": [
+        {
+          "tStart": 0,
+          "tEnd": 0.21,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.21,
+          "tEnd": 0.257,
+          "viseme": "L_N_T",
+          "openness": 0.186
+        },
+        {
+          "tStart": 0.257,
+          "tEnd": 0.343,
+          "viseme": "I",
+          "openness": 0.38
+        },
+        {
+          "tStart": 0.343,
+          "tEnd": 0.386,
+          "viseme": "M_B_P",
+          "openness": 0.05
+        },
+        {
+          "tStart": 0.386,
+          "tEnd": 0.43,
+          "viseme": "L_N_T",
+          "openness": 0.286
+        },
+        {
+          "tStart": 0.43,
+          "tEnd": 0.89,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.89,
+          "tEnd": 0.918,
+          "viseme": "L_N_T",
+          "openness": 0.29
+        },
+        {
+          "tStart": 0.918,
+          "tEnd": 0.981,
+          "viseme": "U",
+          "openness": 0.44
+        },
+        {
+          "tStart": 0.981,
+          "tEnd": 1.01,
+          "viseme": "L_N_T",
+          "openness": 0.177
+        },
+        {
+          "tStart": 1.01,
+          "tEnd": 1.065,
+          "viseme": "I",
+          "openness": 0.255
+        },
+        {
+          "tStart": 1.065,
+          "tEnd": 1.122,
+          "viseme": "E",
+          "openness": 0.42
+        },
+        {
+          "tStart": 1.122,
+          "tEnd": 1.162,
+          "viseme": "L_N_T",
+          "openness": 0.219
+        },
+        {
+          "tStart": 1.162,
+          "tEnd": 1.228,
+          "viseme": "O",
+          "openness": 0.525
+        },
+        {
+          "tStart": 1.228,
+          "tEnd": 1.256,
+          "viseme": "L_N_T",
+          "openness": 0.193
+        },
+        {
+          "tStart": 1.256,
+          "tEnd": 1.322,
+          "viseme": "A",
+          "openness": 0.531
+        },
+        {
+          "tStart": 1.322,
+          "tEnd": 1.352,
+          "viseme": "L_N_T",
+          "openness": 0.174
+        },
+        {
+          "tStart": 1.352,
+          "tEnd": 1.418,
+          "viseme": "O",
+          "openness": 0.577
+        },
+        {
+          "tStart": 1.418,
+          "tEnd": 1.446,
+          "viseme": "L_N_T",
+          "openness": 0.31
+        },
+        {
+          "tStart": 1.446,
+          "tEnd": 1.512,
+          "viseme": "O",
+          "openness": 0.715
+        },
+        {
+          "tStart": 1.512,
+          "tEnd": 1.54,
+          "viseme": "L_N_T",
+          "openness": 0.28
+        },
+        {
+          "tStart": 1.54,
+          "tEnd": 1.606,
+          "viseme": "A",
+          "openness": 0.612
+        },
+        {
+          "tStart": 1.606,
+          "tEnd": 1.635,
+          "viseme": "L_N_T",
+          "openness": 0.248
+        },
+        {
+          "tStart": 1.635,
+          "tEnd": 1.692,
+          "viseme": "E",
+          "openness": 0.425
+        },
+        {
+          "tStart": 1.692,
+          "tEnd": 1.72,
+          "viseme": "L_N_T",
+          "openness": 0.201
+        },
+        {
+          "tStart": 1.72,
+          "tEnd": 2.07,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.07,
+          "tEnd": 2.143,
+          "viseme": "M_B_P",
+          "openness": 0.029
+        },
+        {
+          "tStart": 2.143,
+          "tEnd": 2.22,
+          "viseme": "L_N_T",
+          "openness": 0.401
+        },
+        {
+          "tStart": 2.22,
+          "tEnd": 2.383,
+          "viseme": "U",
+          "openness": 0.325
+        },
+        {
+          "tStart": 2.383,
+          "tEnd": 2.46,
+          "viseme": "L_N_T",
+          "openness": 0.234
+        },
+        {
+          "tStart": 2.46,
+          "tEnd": 3.08,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 3.08,
+          "tEnd": 3.235,
+          "viseme": "I",
+          "openness": 0.566
+        },
+        {
+          "tStart": 3.235,
+          "tEnd": 3.411,
+          "viseme": "O",
+          "openness": 0.508
+        },
+        {
+          "tStart": 3.411,
+          "tEnd": 3.49,
+          "viseme": "L_N_T",
+          "openness": 0.231
+        },
+        {
+          "tStart": 3.49,
+          "tEnd": 3.58,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 3.58,
+          "tEnd": 3.617,
+          "viseme": "L_N_T",
+          "openness": 0.17
+        },
+        {
+          "tStart": 3.617,
+          "tEnd": 3.673,
+          "viseme": "I",
+          "openness": 0.325
+        },
+        {
+          "tStart": 3.673,
+          "tEnd": 3.699,
+          "viseme": "L_N_T",
+          "openness": 0.249
+        },
+        {
+          "tStart": 3.699,
+          "tEnd": 3.758,
+          "viseme": "O",
+          "openness": 0.568
+        },
+        {
+          "tStart": 3.758,
+          "tEnd": 3.793,
+          "viseme": "L_N_T",
+          "openness": 0.192
+        },
+        {
+          "tStart": 3.793,
+          "tEnd": 3.852,
+          "viseme": "A",
+          "openness": 0.795
+        },
+        {
+          "tStart": 3.852,
+          "tEnd": 3.877,
+          "viseme": "L_N_T",
+          "openness": 0.293
+        },
+        {
+          "tStart": 3.877,
+          "tEnd": 3.902,
+          "viseme": "M_B_P",
+          "openness": 0.044
+        },
+        {
+          "tStart": 3.902,
+          "tEnd": 3.951,
+          "viseme": "I",
+          "openness": 0.411
+        },
+        {
+          "tStart": 3.951,
+          "tEnd": 3.987,
+          "viseme": "L_N_T",
+          "openness": 0.28
+        },
+        {
+          "tStart": 3.987,
+          "tEnd": 4.011,
+          "viseme": "F_V",
+          "openness": 0.16
+        },
+        {
+          "tStart": 4.011,
+          "tEnd": 4.07,
+          "viseme": "O",
+          "openness": 0.561
+        },
+        {
+          "tStart": 4.07,
+          "tEnd": 4.105,
+          "viseme": "L_N_T",
+          "openness": 0.215
+        },
+        {
+          "tStart": 4.105,
+          "tEnd": 4.155,
+          "viseme": "I",
+          "openness": 0.316
+        },
+        {
+          "tStart": 4.155,
+          "tEnd": 4.214,
+          "viseme": "O",
+          "openness": 0.573
+        },
+        {
+          "tStart": 4.214,
+          "tEnd": 4.239,
+          "viseme": "L_N_T",
+          "openness": 0.211
+        },
+        {
+          "tStart": 4.239,
+          "tEnd": 4.29,
+          "viseme": "E",
+          "openness": 0.392
+        },
+        {
+          "tStart": 4.29,
+          "tEnd": 4.9,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 4.9,
+          "tEnd": 4.944,
+          "viseme": "F_V",
+          "openness": 0.174
+        },
+        {
+          "tStart": 4.944,
+          "tEnd": 5.034,
+          "viseme": "I",
+          "openness": 0.45
+        },
+        {
+          "tStart": 5.034,
+          "tEnd": 5.078,
+          "viseme": "F_V",
+          "openness": 0.131
+        },
+        {
+          "tStart": 5.078,
+          "tEnd": 5.124,
+          "viseme": "L_N_T",
+          "openness": 0.255
+        },
+        {
+          "tStart": 5.124,
+          "tEnd": 5.215,
+          "viseme": "I",
+          "openness": 0.314
+        },
+        {
+          "tStart": 5.215,
+          "tEnd": 5.261,
+          "viseme": "L_N_T",
+          "openness": 0.246
+        },
+        {
+          "tStart": 5.261,
+          "tEnd": 5.364,
+          "viseme": "I",
+          "openness": 0.359
+        },
+        {
+          "tStart": 5.364,
+          "tEnd": 5.41,
+          "viseme": "L_N_T",
+          "openness": 0.239
+        },
+        {
+          "tStart": 5.41,
+          "tEnd": 5.51,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 5.51,
+          "tEnd": 5.62,
+          "viseme": "A",
+          "openness": 0.681
+        },
+        {
+          "tStart": 5.62,
+          "tEnd": 5.72,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 5.72,
+          "tEnd": 5.744,
+          "viseme": "M_B_P",
+          "openness": 0.031
+        },
+        {
+          "tStart": 5.744,
+          "tEnd": 5.804,
+          "viseme": "A",
+          "openness": 0.549
+        },
+        {
+          "tStart": 5.804,
+          "tEnd": 5.83,
+          "viseme": "L_N_T",
+          "openness": 0.197
+        },
+        {
+          "tStart": 5.83,
+          "tEnd": 6.64,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 6.64,
+          "tEnd": 6.644,
+          "viseme": "L_N_T",
+          "openness": 0.176
+        },
+        {
+          "tStart": 6.644,
+          "tEnd": 6.65,
+          "viseme": "I",
+          "openness": 0.282
+        },
+        {
+          "tStart": 6.65,
+          "tEnd": 6.654,
+          "viseme": "M_B_P",
+          "openness": 0.031
+        },
+        {
+          "tStart": 6.654,
+          "tEnd": 6.659,
+          "viseme": "L_N_T",
+          "openness": 0.208
+        },
+        {
+          "tStart": 6.659,
+          "tEnd": 6.666,
+          "viseme": "U",
+          "openness": 0.392
+        },
+        {
+          "tStart": 6.666,
+          "tEnd": 6.67,
+          "viseme": "L_N_T",
+          "openness": 0.215
+        },
+        {
+          "tStart": 6.67,
+          "tEnd": 6.677,
+          "viseme": "I",
+          "openness": 0.31
+        },
+        {
+          "tStart": 6.677,
+          "tEnd": 6.684,
+          "viseme": "E",
+          "openness": 0.424
+        },
+        {
+          "tStart": 6.684,
+          "tEnd": 6.689,
+          "viseme": "L_N_T",
+          "openness": 0.222
+        },
+        {
+          "tStart": 6.689,
+          "tEnd": 6.697,
+          "viseme": "O",
+          "openness": 0.556
+        },
+        {
+          "tStart": 6.697,
+          "tEnd": 6.7,
+          "viseme": "L_N_T",
+          "openness": 0.223
+        },
+        {
+          "tStart": 6.7,
+          "tEnd": 6.708,
+          "viseme": "A",
+          "openness": 0.606
+        },
+        {
+          "tStart": 6.708,
+          "tEnd": 6.712,
+          "viseme": "L_N_T",
+          "openness": 0.224
+        },
+        {
+          "tStart": 6.712,
+          "tEnd": 6.72,
+          "viseme": "O",
+          "openness": 0.636
+        },
+        {
+          "tStart": 6.72,
+          "tEnd": 6.724,
+          "viseme": "L_N_T",
+          "openness": 0.266
+        },
+        {
+          "tStart": 6.724,
+          "tEnd": 6.732,
+          "viseme": "O",
+          "openness": 0.665
+        },
+        {
+          "tStart": 6.732,
+          "tEnd": 6.735,
+          "viseme": "L_N_T",
+          "openness": 0.254
+        },
+        {
+          "tStart": 6.735,
+          "tEnd": 6.743,
+          "viseme": "A",
+          "openness": 0.686
+        },
+        {
+          "tStart": 6.743,
+          "tEnd": 6.747,
+          "viseme": "L_N_T",
+          "openness": 0.27
+        },
+        {
+          "tStart": 6.747,
+          "tEnd": 6.754,
+          "viseme": "E",
+          "openness": 0.55
+        },
+        {
+          "tStart": 6.754,
+          "tEnd": 6.757,
+          "viseme": "L_N_T",
+          "openness": 0.288
+        },
+        {
+          "tStart": 6.757,
+          "tEnd": 6.761,
+          "viseme": "M_B_P",
+          "openness": 0.042
+        },
+        {
+          "tStart": 6.761,
+          "tEnd": 6.764,
+          "viseme": "L_N_T",
+          "openness": 0.264
+        },
+        {
+          "tStart": 6.764,
+          "tEnd": 6.772,
+          "viseme": "U",
+          "openness": 0.482
+        },
+        {
+          "tStart": 6.772,
+          "tEnd": 6.775,
+          "viseme": "L_N_T",
+          "openness": 0.283
+        },
+        {
+          "tStart": 6.775,
+          "tEnd": 6.782,
+          "viseme": "I",
+          "openness": 0.399
+        },
+        {
+          "tStart": 6.782,
+          "tEnd": 6.79,
+          "viseme": "O",
+          "openness": 0.702
+        },
+        {
+          "tStart": 6.79,
+          "tEnd": 6.796,
+          "viseme": "L_N_T",
+          "openness": 0.283
+        },
+        {
+          "tStart": 6.796,
+          "tEnd": 6.804,
+          "viseme": "I",
+          "openness": 0.4
+        },
+        {
+          "tStart": 6.804,
+          "tEnd": 6.807,
+          "viseme": "L_N_T",
+          "openness": 0.291
+        },
+        {
+          "tStart": 6.807,
+          "tEnd": 6.815,
+          "viseme": "O",
+          "openness": 0.705
+        },
+        {
+          "tStart": 6.815,
+          "tEnd": 6.82,
+          "viseme": "L_N_T",
+          "openness": 0.282
+        },
+        {
+          "tStart": 6.82,
+          "tEnd": 6.828,
+          "viseme": "A",
+          "openness": 0.796
+        },
+        {
+          "tStart": 6.828,
+          "tEnd": 6.832,
+          "viseme": "L_N_T",
+          "openness": 0.243
+        },
+        {
+          "tStart": 6.832,
+          "tEnd": 6.835,
+          "viseme": "M_B_P",
+          "openness": 0.036
+        },
+        {
+          "tStart": 6.835,
+          "tEnd": 6.842,
+          "viseme": "I",
+          "openness": 0.343
+        },
+        {
+          "tStart": 6.842,
+          "tEnd": 6.847,
+          "viseme": "L_N_T",
+          "openness": 0.204
+        },
+        {
+          "tStart": 6.847,
+          "tEnd": 6.85,
+          "viseme": "F_V",
+          "openness": 0.132
+        },
+        {
+          "tStart": 6.85,
+          "tEnd": 6.858,
+          "viseme": "O",
+          "openness": 0.526
+        },
+        {
+          "tStart": 6.858,
+          "tEnd": 6.863,
+          "viseme": "L_N_T",
+          "openness": 0.227
+        },
+        {
+          "tStart": 6.863,
+          "tEnd": 6.87,
+          "viseme": "I",
+          "openness": 0.321
+        },
+        {
+          "tStart": 6.87,
+          "tEnd": 6.878,
+          "viseme": "O",
+          "openness": 0.719
+        },
+        {
+          "tStart": 6.878,
+          "tEnd": 6.882,
+          "viseme": "L_N_T",
+          "openness": 0.287
+        },
+        {
+          "tStart": 6.882,
+          "tEnd": 6.889,
+          "viseme": "E",
+          "openness": 0.529
+        },
+        {
+          "tStart": 6.889,
+          "tEnd": 6.892,
+          "viseme": "F_V",
+          "openness": 0.176
+        },
+        {
+          "tStart": 6.892,
+          "tEnd": 6.899,
+          "viseme": "I",
+          "openness": 0.384
+        },
+        {
+          "tStart": 6.899,
+          "tEnd": 6.902,
+          "viseme": "F_V",
+          "openness": 0.188
+        },
+        {
+          "tStart": 6.902,
+          "tEnd": 6.905,
+          "viseme": "L_N_T",
+          "openness": 0.29
+        },
+        {
+          "tStart": 6.905,
+          "tEnd": 6.912,
+          "viseme": "I",
+          "openness": 0.409
+        },
+        {
+          "tStart": 6.912,
+          "tEnd": 6.916,
+          "viseme": "L_N_T",
+          "openness": 0.301
+        },
+        {
+          "tStart": 6.916,
+          "tEnd": 6.923,
+          "viseme": "I",
+          "openness": 0.425
+        },
+        {
+          "tStart": 6.923,
+          "tEnd": 6.927,
+          "viseme": "L_N_T",
+          "openness": 0.26
+        },
+        {
+          "tStart": 6.927,
+          "tEnd": 6.935,
+          "viseme": "A",
+          "openness": 0.542
+        },
+        {
+          "tStart": 6.935,
+          "tEnd": 6.938,
+          "viseme": "M_B_P",
+          "openness": 0.029
+        },
+        {
+          "tStart": 6.938,
+          "tEnd": 6.947,
+          "viseme": "A",
+          "openness": 0.536
+        },
+        {
+          "tStart": 6.947,
+          "tEnd": 6.95,
+          "viseme": "L_N_T",
+          "openness": 0.198
+        },
+        {
+          "tStart": 6.95,
+          "tEnd": 7.04,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 7.04,
+          "tEnd": 7.044,
+          "viseme": "L_N_T",
+          "openness": 0.201
+        },
+        {
+          "tStart": 7.044,
+          "tEnd": 7.053,
+          "viseme": "I",
+          "openness": 0.322
+        },
+        {
+          "tStart": 7.053,
+          "tEnd": 7.056,
+          "viseme": "M_B_P",
+          "openness": 0.034
+        },
+        {
+          "tStart": 7.056,
+          "tEnd": 7.062,
+          "viseme": "L_N_T",
+          "openness": 0.234
+        },
+        {
+          "tStart": 7.062,
+          "tEnd": 7.072,
+          "viseme": "U",
+          "openness": 0.432
+        },
+        {
+          "tStart": 7.072,
+          "tEnd": 7.076,
+          "viseme": "L_N_T",
+          "openness": 0.238
+        },
+        {
+          "tStart": 7.076,
+          "tEnd": 7.084,
+          "viseme": "I",
+          "openness": 0.337
+        },
+        {
+          "tStart": 7.084,
+          "tEnd": 7.092,
+          "viseme": "E",
+          "openness": 0.458
+        },
+        {
+          "tStart": 7.092,
+          "tEnd": 7.098,
+          "viseme": "L_N_T",
+          "openness": 0.242
+        },
+        {
+          "tStart": 7.098,
+          "tEnd": 7.108,
+          "viseme": "O",
+          "openness": 0.623
+        },
+        {
+          "tStart": 7.108,
+          "tEnd": 7.112,
+          "viseme": "L_N_T",
+          "openness": 0.249
+        },
+        {
+          "tStart": 7.112,
+          "tEnd": 7.122,
+          "viseme": "A",
+          "openness": 0.694
+        },
+        {
+          "tStart": 7.122,
+          "tEnd": 7.126,
+          "viseme": "L_N_T",
+          "openness": 0.235
+        },
+        {
+          "tStart": 7.126,
+          "tEnd": 7.136,
+          "viseme": "O",
+          "openness": 0.679
+        },
+        {
+          "tStart": 7.136,
+          "tEnd": 7.14,
+          "viseme": "L_N_T",
+          "openness": 0.272
+        },
+        {
+          "tStart": 7.14,
+          "tEnd": 7.149,
+          "viseme": "O",
+          "openness": 0.688
+        },
+        {
+          "tStart": 7.149,
+          "tEnd": 7.154,
+          "viseme": "L_N_T",
+          "openness": 0.276
+        },
+        {
+          "tStart": 7.154,
+          "tEnd": 7.163,
+          "viseme": "A",
+          "openness": 0.746
+        },
+        {
+          "tStart": 7.163,
+          "tEnd": 7.168,
+          "viseme": "L_N_T",
+          "openness": 0.304
+        },
+        {
+          "tStart": 7.168,
+          "tEnd": 7.176,
+          "viseme": "E",
+          "openness": 0.537
+        },
+        {
+          "tStart": 7.176,
+          "tEnd": 7.18,
+          "viseme": "L_N_T",
+          "openness": 0.281
+        },
+        {
+          "tStart": 7.18,
+          "tEnd": 7.184,
+          "viseme": "M_B_P",
+          "openness": 0.041
+        },
+        {
+          "tStart": 7.184,
+          "tEnd": 7.188,
+          "viseme": "L_N_T",
+          "openness": 0.279
+        },
+        {
+          "tStart": 7.188,
+          "tEnd": 7.197,
+          "viseme": "U",
+          "openness": 0.504
+        },
+        {
+          "tStart": 7.197,
+          "tEnd": 7.201,
+          "viseme": "L_N_T",
+          "openness": 0.277
+        },
+        {
+          "tStart": 7.201,
+          "tEnd": 7.209,
+          "viseme": "I",
+          "openness": 0.396
+        },
+        {
+          "tStart": 7.209,
+          "tEnd": 7.218,
+          "viseme": "O",
+          "openness": 0.788
+        },
+        {
+          "tStart": 7.218,
+          "tEnd": 7.226,
+          "viseme": "L_N_T",
+          "openness": 0.279
+        },
+        {
+          "tStart": 7.226,
+          "tEnd": 7.235,
+          "viseme": "I",
+          "openness": 0.414
+        },
+        {
+          "tStart": 7.235,
+          "tEnd": 7.24,
+          "viseme": "L_N_T",
+          "openness": 0.294
+        },
+        {
+          "tStart": 7.24,
+          "tEnd": 7.249,
+          "viseme": "O",
+          "openness": 0.763
+        },
+        {
+          "tStart": 7.249,
+          "tEnd": 7.255,
+          "viseme": "L_N_T",
+          "openness": 0.295
+        },
+        {
+          "tStart": 7.255,
+          "tEnd": 7.265,
+          "viseme": "A",
+          "openness": 0.798
+        },
+        {
+          "tStart": 7.265,
+          "tEnd": 7.269,
+          "viseme": "L_N_T",
+          "openness": 0.263
+        },
+        {
+          "tStart": 7.269,
+          "tEnd": 7.273,
+          "viseme": "M_B_P",
+          "openness": 0.036
+        },
+        {
+          "tStart": 7.273,
+          "tEnd": 7.281,
+          "viseme": "I",
+          "openness": 0.344
+        },
+        {
+          "tStart": 7.281,
+          "tEnd": 7.287,
+          "viseme": "L_N_T",
+          "openness": 0.225
+        },
+        {
+          "tStart": 7.287,
+          "tEnd": 7.291,
+          "viseme": "F_V",
+          "openness": 0.145
+        },
+        {
+          "tStart": 7.291,
+          "tEnd": 7.3,
+          "viseme": "O",
+          "openness": 0.631
+        },
+        {
+          "tStart": 7.3,
+          "tEnd": 7.306,
+          "viseme": "L_N_T",
+          "openness": 0.223
+        },
+        {
+          "tStart": 7.306,
+          "tEnd": 7.314,
+          "viseme": "I",
+          "openness": 0.286
+        },
+        {
+          "tStart": 7.314,
+          "tEnd": 7.324,
+          "viseme": "O",
+          "openness": 0.506
+        },
+        {
+          "tStart": 7.324,
+          "tEnd": 7.328,
+          "viseme": "L_N_T",
+          "openness": 0.194
+        },
+        {
+          "tStart": 7.328,
+          "tEnd": 7.337,
+          "viseme": "E",
+          "openness": 0.368
+        },
+        {
+          "tStart": 7.337,
+          "tEnd": 7.341,
+          "viseme": "F_V",
+          "openness": 0.125
+        },
+        {
+          "tStart": 7.341,
+          "tEnd": 7.349,
+          "viseme": "I",
+          "openness": 0.271
+        },
+        {
+          "tStart": 7.349,
+          "tEnd": 7.353,
+          "viseme": "F_V",
+          "openness": 0.123
+        },
+        {
+          "tStart": 7.353,
+          "tEnd": 7.357,
+          "viseme": "L_N_T",
+          "openness": 0.191
+        },
+        {
+          "tStart": 7.357,
+          "tEnd": 7.365,
+          "viseme": "I",
+          "openness": 0.267
+        },
+        {
+          "tStart": 7.365,
+          "tEnd": 7.369,
+          "viseme": "L_N_T",
+          "openness": 0.189
+        },
+        {
+          "tStart": 7.369,
+          "tEnd": 7.378,
+          "viseme": "I",
+          "openness": 0.266
+        },
+        {
+          "tStart": 7.378,
+          "tEnd": 7.383,
+          "viseme": "L_N_T",
+          "openness": 0.187
+        },
+        {
+          "tStart": 7.383,
+          "tEnd": 7.392,
+          "viseme": "A",
+          "openness": 0.507
+        },
+        {
+          "tStart": 7.392,
+          "tEnd": 7.396,
+          "viseme": "M_B_P",
+          "openness": 0.028
+        },
+        {
+          "tStart": 7.396,
+          "tEnd": 7.406,
+          "viseme": "A",
+          "openness": 0.522
+        },
+        {
+          "tStart": 7.406,
+          "tEnd": 7.41,
+          "viseme": "L_N_T",
+          "openness": 0.193
+        },
+        {
+          "tStart": 7.41,
+          "tEnd": 8.28,
+          "viseme": "rest",
+          "openness": 0
+        }
+      ]
+    },
+    {
+      "id": "line_07a_payoff",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 5,
+      "text": "You didn't lose willpower. The building guided your feet.",
+      "wavFile": "line_07a_payoff.wav",
+      "startSec": 42.634,
+      "durationSec": 3.864,
+      "endSec": 46.498,
+      "visemes": []
+    },
+    {
+      "id": "line_07b_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 5,
+      "text": "Which store aisle traps you every time?",
+      "wavFile": "line_07b_cta.wav",
+      "startSec": 46.678,
+      "durationSec": 2.592,
+      "endSec": 49.27,
+      "visemes": []
+    }
+  ]
+}

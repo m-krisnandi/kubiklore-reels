@@ -1,0 +1,86 @@
+{
+  "scenes": [
+    {
+      "sceneId": "ep01_supermarket_trap",
+      "timeOfDay": "afternoon",
+      "clockTime": "17:05",
+      "dayIndex": 1,
+      "solarPosition": {
+        "elevationDeg": 14,
+        "azimuthDeg": -102,
+        "keySource": "sun",
+        "celestialElevationDeg": 14,
+        "celestialAzimuthDeg": -102
+      },
+      "skyCondition": {
+        "label": "golden_hour_amber_sky",
+        "zenithColor": "#3e588c",
+        "midColor": "#a67c7e",
+        "horizonColor": "#eba063",
+        "cloudTintColor": "#ffd9b3",
+        "cloudUndersideColor": "#8d6d7b",
+        "cloudCoverage": 0.38,
+        "starsOpacity": 0,
+        "sunDiscOpacity": 0.95,
+        "moonDiscOpacity": 0
+      },
+      "weather": {
+        "condition": "clear_calm",
+        "windSpeedMps": 2,
+        "windDirection": [
+          0.85,
+          0,
+          0.52
+        ],
+        "precipitationIntensity": 0,
+        "surfaceWetness": 0
+      },
+      "ambientLighting": {
+        "hemiSkyColor": "#8d8eb8",
+        "hemiGroundColor": "#735743",
+        "hemiIntensity": 0.64,
+        "rimColor": "#ffd299",
+        "rimIntensity": 0.48,
+        "exposure": 1
+      },
+      "sunlight": {
+        "color": "#ffb56b",
+        "colorTemperatureK": 3300,
+        "intensity": 2.15
+      },
+      "shadow": {
+        "castShadows": true,
+        "directionVector": [
+          0.9491,
+          -0.2419,
+          0.2017
+        ],
+        "lengthFactor": 4.01,
+        "softnessRadius": 2.6
+      },
+      "atmosphere": {
+        "fogColor": "#e2aa7a",
+        "fogDensity": 0.0092,
+        "bloomThreshold": 0.9,
+        "bloomStrength": 0.12,
+        "noOverexposedWindows": true
+      },
+      "environmentalActivity": {
+        "pedestrianDensity": "high",
+        "trafficDensity": "high",
+        "vehicleHeadlightsOn": false,
+        "streetlightsOn": false,
+        "streetlightsIntensity": 0.15,
+        "interiorWindowsLitRatio": 0.22,
+        "interiorWindowEmissiveIntensity": 0.25,
+        "birdsActive": true,
+        "windSwayAmplitude": 0.45,
+        "soundscapeCues": [
+          "afternoon_breeze",
+          "evening_commute",
+          "returning_sparrows"
+        ]
+      }
+    }
+  ]
+}

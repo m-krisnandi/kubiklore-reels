@@ -1,0 +1,9 @@
+# Dependencies & OS files
+node_modules/
+.DS_Store
+
+# Temporary per-frame render caches
+**/output/frames/
+
+# Files exceeding GitHub's 100 MB single-file limit
+03_why_lanes_rarely_fix_traffic/03_why_lanes_rarely_fix_traffic.mp4

@@ -1,0 +1,252 @@
+{
+  "palettes": {
+    "mainCharacters": [
+      "#f2c8a8",
+      "#e39686",
+      "#2b2d34",
+      "#d1944c",
+      "#ede6d6",
+      "#2f3846",
+      "#56708c",
+      "#3b2b27",
+      "#3f7275",
+      "#ede6d6",
+      "#263449",
+      "#8c5a43"
+    ],
+    "supportingCharacters": [
+      "#686b73",
+      "#d8dee4",
+      "#d6c7b2",
+      "#2f333a",
+      "#252930",
+      "#262930",
+      "#ede6d6"
+    ],
+    "clothing": [
+      "#363b45",
+      "#6e4f3a",
+      "#4c6d70",
+      "#e2dccf"
+    ],
+    "buildings": [
+      "#9f614e",
+      "#dfd5c3",
+      "#c7baa4",
+      "#d4cab8",
+      "#3b5063",
+      "#3a424d",
+      "#2d3540"
+    ],
+    "streets": [
+      "#343942",
+      "#a6a39a",
+      "#8e8b82",
+      "#dfd8c8",
+      "#5e4b3c",
+      "#667552"
+    ],
+    "furniture": [
+      "#3c4552",
+      "#c9bfb0",
+      "#7a5942",
+      "#cfc6b6",
+      "#455a6e",
+      "#cfe6f2"
+    ],
+    "environmentalProps": [
+      "#56708c",
+      "#2b3038",
+      "#333942",
+      "#6e4f3a",
+      "#667552",
+      "#b25444"
+    ],
+    "lighting": [
+      "#4a729c",
+      "#7fa3c4",
+      "#d9d3c6",
+      "#fff2dc",
+      "#a8c6e0",
+      "#6e6456",
+      "#ffe2b0",
+      "#b8e0f5"
+    ],
+    "decorativeElements": [
+      "#cf9851",
+      "#4b7b7d",
+      "#b2624b",
+      "#e8e0cf",
+      "#32445e",
+      "#d6a449",
+      "#ece8df",
+      "#4b78a6"
+    ]
+  },
+  "lightingConfig": {
+    "bloomThreshold": 0.92,
+    "bloomStrength": 0.1,
+    "fogDensity": 0.011,
+    "hasKeyLight": true,
+    "hasSoftFill": true,
+    "hasRimLight": true,
+    "characterContrastVerified": true
+  },
+  "characters": [
+    {
+      "id": "leo",
+      "anatomyParts": [
+        "head",
+        "neck",
+        "torso",
+        "shoulders",
+        "upper_arms",
+        "forearms",
+        "hands",
+        "waist",
+        "upper_legs",
+        "lower_legs",
+        "feet"
+      ],
+      "pivots": [
+        "neck",
+        "shoulders",
+        "elbows",
+        "wrists",
+        "hips",
+        "knees",
+        "ankles"
+      ],
+      "materials": {
+        "skinRoughness": 0.45,
+        "hairRoughness": 0.62,
+        "clothingRoughness": 0.72
+      },
+      "backAttachments": [
+        {
+          "id": "leo_pack",
+          "kind": "backpack",
+          "parts": [
+            "main_compartment",
+            "straps",
+            "front_pocket"
+          ],
+          "clipsTorso": false
+        }
+      ],
+      "clothingShape": {
+        "isRigidBoxyBlock": false,
+        "hasBeveledEdges": true,
+        "excessiveRealisticCloth": false
+      }
+    },
+    {
+      "id": "mina",
+      "anatomyParts": [
+        "head",
+        "neck",
+        "torso",
+        "shoulders",
+        "upper_arms",
+        "forearms",
+        "hands",
+        "waist",
+        "upper_legs",
+        "lower_legs",
+        "feet"
+      ],
+      "pivots": [
+        "neck",
+        "shoulders",
+        "elbows",
+        "wrists",
+        "hips",
+        "knees",
+        "ankles"
+      ],
+      "materials": {
+        "skinRoughness": 0.45,
+        "hairRoughness": 0.62,
+        "clothingRoughness": 0.72
+      },
+      "backAttachments": [],
+      "clothingShape": {
+        "isRigidBoxyBlock": false,
+        "hasBeveledEdges": true,
+        "excessiveRealisticCloth": false
+      },
+      "skirt": {
+        "present": true,
+        "silhouette": "a_line_flare",
+        "isRigidBox": false,
+        "hasFlareOrVolume": true,
+        "hasBeveledOrRoundedEdges": true
+      }
+    },
+    {
+      "id": "pak_hendra",
+      "anatomyParts": [
+        "head",
+        "neck",
+        "torso",
+        "shoulders",
+        "upper_arms",
+        "forearms",
+        "hands",
+        "waist",
+        "upper_legs",
+        "lower_legs",
+        "feet"
+      ],
+      "pivots": [
+        "neck",
+        "shoulders",
+        "elbows",
+        "wrists",
+        "hips",
+        "knees",
+        "ankles"
+      ],
+      "materials": {
+        "skinRoughness": 0.45,
+        "hairRoughness": 0.62,
+        "clothingRoughness": 0.72
+      },
+      "backAttachments": [],
+      "clothingShape": {
+        "isRigidBoxyBlock": false,
+        "hasBeveledEdges": true,
+        "excessiveRealisticCloth": false
+      }
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "front_window",
+      "category": "storefront",
+      "parts": [
+        "frame",
+        "glass_panel",
+        "mullions"
+      ]
+    },
+    {
+      "id": "side_window",
+      "category": "window",
+      "parts": [
+        "frame",
+        "glass_panel",
+        "mullions"
+      ]
+    },
+    {
+      "id": "cooler_glass",
+      "category": "display_case",
+      "parts": [
+        "frame",
+        "glass_panel",
+        "mullions"
+      ]
+    }
+  ]
+}

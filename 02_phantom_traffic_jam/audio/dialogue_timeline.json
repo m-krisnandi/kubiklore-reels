@@ -1,0 +1,528 @@
+{
+  "totalDurationSec": 32.98,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 1,
+      "text": "One tiny brake tap can lock a highway for an hour\u2014with zero crash.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.06,
+      "durationSec": 4.248,
+      "endSec": 4.308,
+      "visemes": []
+    },
+    {
+      "id": "line_02_leo",
+      "speaker": "leo",
+      "kind": "dialogue",
+      "listenerIds": [
+        "mina"
+      ],
+      "beat": 2,
+      "text": "Wait\u2014there's no crash ahead! Why are we stopped?",
+      "wavFile": "line_02_leo.wav",
+      "startSec": 4.558,
+      "durationSec": 4.392,
+      "endSec": 8.95,
+      "visemes": [
+        {
+          "tStart": 0,
+          "tEnd": 0.2,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.2,
+          "tEnd": 0.241,
+          "viseme": "U",
+          "openness": 0.444
+        },
+        {
+          "tStart": 0.241,
+          "tEnd": 0.287,
+          "viseme": "A",
+          "openness": 1
+        },
+        {
+          "tStart": 0.287,
+          "tEnd": 0.325,
+          "viseme": "I",
+          "openness": 0.52
+        },
+        {
+          "tStart": 0.325,
+          "tEnd": 0.353,
+          "viseme": "L_N_T",
+          "openness": 0.357
+        },
+        {
+          "tStart": 0.353,
+          "tEnd": 0.392,
+          "viseme": "E",
+          "openness": 0.577
+        },
+        {
+          "tStart": 0.392,
+          "tEnd": 0.411,
+          "viseme": "L_N_T",
+          "openness": 0.241
+        },
+        {
+          "tStart": 0.411,
+          "tEnd": 0.45,
+          "viseme": "E",
+          "openness": 0.353
+        },
+        {
+          "tStart": 0.45,
+          "tEnd": 0.47,
+          "viseme": "L_N_T",
+          "openness": 0.194
+        },
+        {
+          "tStart": 0.47,
+          "tEnd": 0.6,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.6,
+          "tEnd": 0.653,
+          "viseme": "L_N_T",
+          "openness": 0.345
+        },
+        {
+          "tStart": 0.653,
+          "tEnd": 0.777,
+          "viseme": "O",
+          "openness": 0.659
+        },
+        {
+          "tStart": 0.777,
+          "tEnd": 0.852,
+          "viseme": "L_N_T",
+          "openness": 0.267
+        },
+        {
+          "tStart": 0.852,
+          "tEnd": 0.975,
+          "viseme": "A",
+          "openness": 0.952
+        },
+        {
+          "tStart": 0.975,
+          "tEnd": 1.032,
+          "viseme": "L_N_T",
+          "openness": 0.161
+        },
+        {
+          "tStart": 1.032,
+          "tEnd": 1.155,
+          "viseme": "A",
+          "openness": 0.748
+        },
+        {
+          "tStart": 1.155,
+          "tEnd": 1.209,
+          "viseme": "L_N_T",
+          "openness": 0.334
+        },
+        {
+          "tStart": 1.209,
+          "tEnd": 1.327,
+          "viseme": "I",
+          "openness": 0.346
+        },
+        {
+          "tStart": 1.327,
+          "tEnd": 1.38,
+          "viseme": "L_N_T",
+          "openness": 0.342
+        },
+        {
+          "tStart": 1.38,
+          "tEnd": 1.493,
+          "viseme": "U",
+          "openness": 0.499
+        },
+        {
+          "tStart": 1.493,
+          "tEnd": 1.546,
+          "viseme": "L_N_T",
+          "openness": 0.308
+        },
+        {
+          "tStart": 1.546,
+          "tEnd": 1.65,
+          "viseme": "I",
+          "openness": 0.277
+        },
+        {
+          "tStart": 1.65,
+          "tEnd": 2.62,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 2.62,
+          "tEnd": 2.735,
+          "viseme": "A",
+          "openness": 1
+        },
+        {
+          "tStart": 2.735,
+          "tEnd": 2.785,
+          "viseme": "L_N_T",
+          "openness": 0.322
+        },
+        {
+          "tStart": 2.785,
+          "tEnd": 2.885,
+          "viseme": "E",
+          "openness": 0.671
+        },
+        {
+          "tStart": 2.885,
+          "tEnd": 2.99,
+          "viseme": "U",
+          "openness": 0.459
+        },
+        {
+          "tStart": 2.99,
+          "tEnd": 3.089,
+          "viseme": "E",
+          "openness": 0.592
+        },
+        {
+          "tStart": 3.089,
+          "tEnd": 3.159,
+          "viseme": "L_N_T",
+          "openness": 0.241
+        },
+        {
+          "tStart": 3.159,
+          "tEnd": 3.274,
+          "viseme": "O",
+          "openness": 0.829
+        },
+        {
+          "tStart": 3.274,
+          "tEnd": 3.341,
+          "viseme": "M_B_P",
+          "openness": 0.049
+        },
+        {
+          "tStart": 3.341,
+          "tEnd": 3.44,
+          "viseme": "E",
+          "openness": 0.368
+        },
+        {
+          "tStart": 3.44,
+          "tEnd": 3.49,
+          "viseme": "L_N_T",
+          "openness": 0.181
+        },
+        {
+          "tStart": 3.49,
+          "tEnd": 4.392,
+          "viseme": "rest",
+          "openness": 0
+        }
+      ]
+    },
+    {
+      "id": "line_03_mina",
+      "speaker": "mina",
+      "kind": "dialogue",
+      "listenerIds": [
+        "leo"
+      ],
+      "beat": 2,
+      "text": "Watch behind. Every driver braked a little harder.",
+      "wavFile": "line_03_mina.wav",
+      "startSec": 9.17,
+      "durationSec": 4.008,
+      "endSec": 13.178,
+      "visemes": [
+        {
+          "tStart": 0,
+          "tEnd": 0.23,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 0.23,
+          "tEnd": 0.366,
+          "viseme": "U",
+          "openness": 0.685
+        },
+        {
+          "tStart": 0.366,
+          "tEnd": 0.516,
+          "viseme": "A",
+          "openness": 0.561
+        },
+        {
+          "tStart": 0.516,
+          "tEnd": 0.608,
+          "viseme": "L_N_T",
+          "openness": 0.193
+        },
+        {
+          "tStart": 0.608,
+          "tEnd": 0.669,
+          "viseme": "M_B_P",
+          "openness": 0.037
+        },
+        {
+          "tStart": 0.669,
+          "tEnd": 0.799,
+          "viseme": "E",
+          "openness": 0.517
+        },
+        {
+          "tStart": 0.799,
+          "tEnd": 0.863,
+          "viseme": "L_N_T",
+          "openness": 0.286
+        },
+        {
+          "tStart": 0.863,
+          "tEnd": 0.989,
+          "viseme": "I",
+          "openness": 0.341
+        },
+        {
+          "tStart": 0.989,
+          "tEnd": 1.08,
+          "viseme": "L_N_T",
+          "openness": 0.224
+        },
+        {
+          "tStart": 1.08,
+          "tEnd": 1.6,
+          "viseme": "rest",
+          "openness": 0
+        },
+        {
+          "tStart": 1.6,
+          "tEnd": 1.698,
+          "viseme": "E",
+          "openness": 0.767
+        },
+        {
+          "tStart": 1.698,
+          "tEnd": 1.745,
+          "viseme": "F_V",
+          "openness": 0.133
+        },
+        {
+          "tStart": 1.745,
+          "tEnd": 1.843,
+          "viseme": "E",
+          "openness": 0.611
+        },
+        {
+          "tStart": 1.843,
+          "tEnd": 1.893,
+          "viseme": "L_N_T",
+          "openness": 0.246
+        },
+        {
+          "tStart": 1.893,
+          "tEnd": 1.989,
+          "viseme": "I",
+          "openness": 0.532
+        },
+        {
+          "tStart": 1.989,
+          "tEnd": 2.057,
+          "viseme": "L_N_T",
+          "openness": 0.401
+        },
+        {
+          "tStart": 2.057,
+          "tEnd": 2.153,
+          "viseme": "I",
+          "openness": 0.438
+        },
+        {
+          "tStart": 2.153,
+          "tEnd": 2.2,
+          "viseme": "F_V",
+          "openness": 0.186
+        },
+        {
+          "tStart": 2.2,
+          "tEnd": 2.298,
+          "viseme": "E",
+          "openness": 0.693
+        },
+        {
+          "tStart": 2.298,
+          "tEnd": 2.348,
+          "viseme": "L_N_T",
+          "openness": 0.268
+        },
+        {
+          "tStart": 2.348,
+          "tEnd": 2.394,
+          "viseme": "M_B_P",
+          "openness": 0.029
+        },
+        {
+          "tStart": 2.394,
+          "tEnd": 2.443,
+          "viseme": "L_N_T",
+          "openness": 0.178
+        },
+        {
+          "tStart": 2.443,
+          "tEnd": 2.557,
+          "viseme": "A",
+          "openness": 0.965
+        },
+        {
+          "tStart": 2.557,
+          "tEnd": 2.607,
+          "viseme": "L_N_T",
+          "openness": 0.208
+        },
+        {
+          "tStart": 2.607,
+          "tEnd": 2.705,
+          "viseme": "E",
+          "openness": 0.339
+        },
+        {
+          "tStart": 2.705,
+          "tEnd": 2.754,
+          "viseme": "L_N_T",
+          "openness": 0.178
+        },
+        {
+          "tStart": 2.754,
+          "tEnd": 2.868,
+          "viseme": "A",
+          "openness": 0.768
+        },
+        {
+          "tStart": 2.868,
+          "tEnd": 2.917,
+          "viseme": "L_N_T",
+          "openness": 0.241
+        },
+        {
+          "tStart": 2.917,
+          "tEnd": 3.013,
+          "viseme": "I",
+          "openness": 0.365
+        },
+        {
+          "tStart": 3.013,
+          "tEnd": 3.102,
+          "viseme": "L_N_T",
+          "openness": 0.236
+        },
+        {
+          "tStart": 3.102,
+          "tEnd": 3.2,
+          "viseme": "E",
+          "openness": 0.547
+        },
+        {
+          "tStart": 3.2,
+          "tEnd": 3.249,
+          "viseme": "L_N_T",
+          "openness": 0.201
+        },
+        {
+          "tStart": 3.249,
+          "tEnd": 3.363,
+          "viseme": "A",
+          "openness": 0.992
+        },
+        {
+          "tStart": 3.363,
+          "tEnd": 3.432,
+          "viseme": "L_N_T",
+          "openness": 0.238
+        },
+        {
+          "tStart": 3.432,
+          "tEnd": 3.531,
+          "viseme": "E",
+          "openness": 0.435
+        },
+        {
+          "tStart": 3.531,
+          "tEnd": 3.58,
+          "viseme": "L_N_T",
+          "openness": 0.203
+        },
+        {
+          "tStart": 3.58,
+          "tEnd": 4.008,
+          "viseme": "rest",
+          "openness": 0
+        }
+      ]
+    },
+    {
+      "id": "line_04a_wave",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 3,
+      "text": "Driver one taps the brakes. Driver two reacts late and brakes harder.",
+      "wavFile": "line_04a_wave.wav",
+      "startSec": 13.478,
+      "durationSec": 4.752,
+      "endSec": 18.23,
+      "visemes": []
+    },
+    {
+      "id": "line_04b_wave",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 3,
+      "text": "That panic ripples backward into a full stop\u2014long after car one drives away.",
+      "wavFile": "line_04b_wave.wav",
+      "startSec": 18.37,
+      "durationSec": 5.256,
+      "endSec": 23.626,
+      "visemes": []
+    },
+    {
+      "id": "line_05a_name",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 4,
+      "text": "Engineers call this a phantom traffic jam.",
+      "wavFile": "line_05a_name.wav",
+      "startSec": 23.906,
+      "durationSec": 2.832,
+      "endSec": 26.738,
+      "visemes": []
+    },
+    {
+      "id": "line_05b_fix",
+      "speaker": "narrator",
+      "kind": "narration",
+      "listenerIds": [],
+      "beat": 4,
+      "text": "Keep a two-car gap to absorb the wave. Ever hit traffic that vanished for no reason?",
+      "wavFile": "line_05b_fix.wav",
+      "startSec": 26.938,
+      "durationSec": 5.496,
+      "endSec": 32.434,
+      "visemes": []
+    }
+  ]
+}

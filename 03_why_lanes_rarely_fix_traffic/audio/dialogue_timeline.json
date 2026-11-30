@@ -1,0 +1,326 @@
+{
+  "totalDurationSec": 240.32,
+  "scenes": {
+    "1": {
+      "startSec": 0.25,
+      "endSec": 19.894,
+      "beat": 0
+    },
+    "2": {
+      "startSec": 20.594,
+      "endSec": 38.226,
+      "beat": 1
+    },
+    "3": {
+      "startSec": 38.776,
+      "endSec": 50.584,
+      "beat": 1
+    },
+    "4": {
+      "startSec": 51.234,
+      "endSec": 68.438,
+      "beat": 1
+    },
+    "5": {
+      "startSec": 69.088,
+      "endSec": 90.836,
+      "beat": 1
+    },
+    "6": {
+      "startSec": 91.686,
+      "endSec": 107.878,
+      "beat": 2
+    },
+    "7": {
+      "startSec": 108.428,
+      "endSec": 126.36,
+      "beat": 2
+    },
+    "8": {
+      "startSec": 126.96,
+      "endSec": 148.452,
+      "beat": 2
+    },
+    "9": {
+      "startSec": 149.302,
+      "endSec": 186.822,
+      "beat": 3
+    },
+    "10": {
+      "startSec": 187.422,
+      "endSec": 207.07,
+      "beat": 3
+    },
+    "11": {
+      "startSec": 207.92,
+      "endSec": 236.824,
+      "beat": 4
+    }
+  },
+  "lines": [
+    {
+      "id": "s01a_hook_widen",
+      "scene": 1,
+      "beat": 0,
+      "speaker": "narrator",
+      "text": "A city spends billions widening its highway. The lanes double. Everyone expects the jams to vanish. A few years later, the traffic is right back.",
+      "wavFile": "s01a_hook_widen.wav",
+      "startSec": 0.25,
+      "durationSec": 9.912,
+      "endSec": 10.162
+    },
+    {
+      "id": "s01b_hook_question",
+      "scene": 1,
+      "beat": 0,
+      "speaker": "narrator",
+      "text": "Why does adding road so often fail to fix traffic? Researchers have two separate answers, and one of them involves a shortcut that can slow everyone down.",
+      "wavFile": "s01b_hook_question.wav",
+      "startSec": 10.462,
+      "durationSec": 9.432,
+      "endSec": 19.894
+    },
+    {
+      "id": "s02_dt_study",
+      "scene": 2,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "Start with the bigger pattern. Two economists, Gilles Duranton and Matthew Turner, studied two hundred twenty-eight US metropolitan areas between 1983 and 2003.",
+      "wavFile": "s02_dt_study.wav",
+      "startSec": 20.594,
+      "durationSec": 11.64,
+      "endSec": 32.234
+    },
+    {
+      "id": "s02b_dt_compare",
+      "scene": 2,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "They compared how many lane-kilometers of interstate each area had with how much driving happened on them.",
+      "wavFile": "s02b_dt_compare.wav",
+      "startSec": 32.394,
+      "durationSec": 5.832,
+      "endSec": 38.226
+    },
+    {
+      "id": "s03_dt_estimate",
+      "scene": 3,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "Their best estimate was about one point oh three. In plain terms: add ten percent more interstate lanes, and driving on them rises by about ten percent. The new space fills up.",
+      "wavFile": "s03_dt_estimate.wav",
+      "startSec": 38.776,
+      "durationSec": 11.808,
+      "endSec": 50.584
+    },
+    {
+      "id": "s04a_sources_intro",
+      "scene": 4,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "Where does the extra traffic come from? Mostly three places. People already living there drive more. Trucks and commercial traffic grow.",
+      "wavFile": "s04a_sources_intro.wav",
+      "startSec": 51.234,
+      "durationSec": 9.144,
+      "endSec": 60.378
+    },
+    {
+      "id": "s04b_sources_move",
+      "scene": 4,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "And over time, people and businesses move to cities with better roads. Very little of it came from other roads emptying out.",
+      "wavFile": "s04b_sources_move.wav",
+      "startSec": 60.518,
+      "durationSec": 7.92,
+      "endSec": 68.438
+    },
+    {
+      "id": "s05a_buses",
+      "scene": 5,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "The researchers also looked at bus service, and found no evidence that more buses reduced total driving. That fits the idea that road space freed by some drivers gets taken by others.",
+      "wavFile": "s05a_buses.wav",
+      "startSec": 69.088,
+      "durationSec": 11.184,
+      "endSec": 80.272
+    },
+    {
+      "id": "s05b_caveat",
+      "scene": 5,
+      "beat": 1,
+      "speaker": "narrator",
+      "text": "One caution: the strongest evidence is for interstate highways. For other major roads the pattern looks similar, but the authors call that evidence suggestive.",
+      "wavFile": "s05b_caveat.wav",
+      "startSec": 80.492,
+      "durationSec": 10.344,
+      "endSec": 90.836
+    },
+    {
+      "id": "s06_braess_intro",
+      "scene": 6,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "Now a different idea, and it has nothing to do with extra demand. In 1968, the German mathematician Dietrich Braess showed something strange about road networks.",
+      "wavFile": "s06_braess_intro.wav",
+      "startSec": 91.686,
+      "durationSec": 10.416,
+      "endSec": 102.102
+    },
+    {
+      "id": "s06b_braess_setup",
+      "scene": 6,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "Imagine drivers who each pick the fastest route for themselves, with nobody coordinating.",
+      "wavFile": "s06b_braess_setup.wav",
+      "startSec": 102.262,
+      "durationSec": 5.616,
+      "endSec": 107.878
+    },
+    {
+      "id": "s07a_braess_83",
+      "scene": 7,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "In the classic example, the travel time is eighty-three. Now open a new shortcut. It looks fast, so everyone switches to it.",
+      "wavFile": "s07a_braess_83.wav",
+      "startSec": 108.428,
+      "durationSec": 8.232,
+      "endSec": 116.66
+    },
+    {
+      "id": "s07b_braess_92",
+      "scene": 7,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "But the shortcut becomes a bottleneck, and the travel time for every driver rises to ninety-two. Everyone is worse off, and no one has a reason to switch back.",
+      "wavFile": "s07b_braess_92.wav",
+      "startSec": 116.88,
+      "durationSec": 9.48,
+      "endSec": 126.36
+    },
+    {
+      "id": "s08a_conditions",
+      "scene": 8,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "This is Braess's paradox. It does not happen on every road. It needs drivers who choose routes selfishly, and a network and traffic level that fit the pattern.",
+      "wavFile": "s08a_conditions.wav",
+      "startSec": 126.96,
+      "durationSec": 10.296,
+      "endSec": 137.256
+    },
+    {
+      "id": "s08b_separate",
+      "scene": 8,
+      "beat": 2,
+      "speaker": "narrator",
+      "text": "It shows that adding a road can backfire in some networks, not that it always does. And Duranton and Turner set it aside as an unusual case. The two ideas are separate.",
+      "wavFile": "s08b_separate.wav",
+      "startSec": 137.436,
+      "durationSec": 11.016,
+      "endSec": 148.452
+    },
+    {
+      "id": "s09a_seoul_tear",
+      "scene": 9,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "So what happens when a city does the opposite? In Seoul, an elevated expressway and the road beneath it carried about one hundred sixty-eight thousand vehicles a day.",
+      "wavFile": "s09a_seoul_tear.wav",
+      "startSec": 149.302,
+      "durationSec": 9.504,
+      "endSec": 158.806
+    },
+    {
+      "id": "s09b_seoul_stream",
+      "scene": 9,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "Between 2003 and 2005, the city tore it down to restore the Cheonggyecheon stream, and the road shrank from four lanes each way to two.",
+      "wavFile": "s09b_seoul_stream.wav",
+      "startSec": 158.966,
+      "durationSec": 8.832,
+      "endSec": 167.798
+    },
+    {
+      "id": "s09c_chung_study",
+      "scene": 9,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "A study by Chung, Hwang, and Bae found that right after construction, travel speeds fell and traffic volume rose. Then things shifted. Subway ridership increased, and road trips decreased.",
+      "wavFile": "s09c_chung_study.wav",
+      "startSec": 168.038,
+      "durationSec": 13.272,
+      "endSec": 181.31
+    },
+    {
+      "id": "s09d_chung_concl",
+      "scene": 9,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "The authors concluded that travelers changed their behavior even after a major disruption.",
+      "wavFile": "s09d_chung_concl.wav",
+      "startSec": 181.47,
+      "durationSec": 5.352,
+      "endSec": 186.822
+    },
+    {
+      "id": "s10a_seoul_reform",
+      "scene": 10,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "Seoul did more than remove a road. It reorganized its buses, and discouraged driving in the center.",
+      "wavFile": "s10a_seoul_reform.wav",
+      "startSec": 187.422,
+      "durationSec": 6.936,
+      "endSec": 194.358
+    },
+    {
+      "id": "s10b_seoul_numbers",
+      "scene": 10,
+      "beat": 3,
+      "speaker": "narrator",
+      "text": "Across the city, bus ridership rose about fifteen percent and subway ridership about three percent between 2003 and 2008. That is context, not proof that tearing down a road caused it.",
+      "wavFile": "s10b_seoul_numbers.wav",
+      "startSec": 194.518,
+      "durationSec": 12.552,
+      "endSec": 207.07
+    },
+    {
+      "id": "s11a_pricing",
+      "scene": 11,
+      "beat": 4,
+      "speaker": "narrator",
+      "text": "If widening roads fills them up, and transit alone does not empty them, what does work? Duranton and Turner's conclusion points to one tool: charging for road space at busy times, known as congestion pricing.",
+      "wavFile": "s11a_pricing.wav",
+      "startSec": 207.92,
+      "durationSec": 13.152,
+      "endSec": 221.072
+    },
+    {
+      "id": "s11b_tradeoffs",
+      "scene": 11,
+      "beat": 4,
+      "speaker": "narrator",
+      "text": "That is their policy conclusion, not something their data tested directly, and it brings its own tradeoffs: fairness, public acceptance, and who pays.",
+      "wavFile": "s11b_tradeoffs.wav",
+      "startSec": 221.312,
+      "durationSec": 8.976,
+      "endSec": 230.288
+    },
+    {
+      "id": "s11c_outro",
+      "scene": 11,
+      "beat": 4,
+      "speaker": "narrator",
+      "text": "But the core finding stands. More asphalt, by itself, rarely gives drivers their time back.",
+      "wavFile": "s11c_outro.wav",
+      "startSec": 230.488,
+      "durationSec": 6.336,
+      "endSec": 236.824
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+# KubikLore Upload Copy & Metadata
+
+Panduan siap salin untuk upload di semua platform (**YouTube**, **Instagram Reels**, **TikTok**, **Facebook Reels**). Setiap episode baru akan ditambahkan ke bagian bawah file ini.
+
+## Referensi Umum Channel
+- **YouTube**: `@KubikLore`
+- **Instagram / TikTok / Facebook**: `@kubiklore`
+- **Channel Keywords YouTube Studio** (`Settings -> Channel -> Basic info`, maksimal 500 karakter):
+```text
+kubiklore, KubikLore, behavioral psychology, everyday psychology, consumer psychology, supermarket psychology, hidden design traps, urban curiosities, social dynamics, why people do this, how places shape behavior, 3d animated shorts, blocky toy animation, psychology shorts, educational shorts
+```
+- **Country of residence**: Pilih negara domisili asli (`Indonesia` untuk keperluan verifikasi monetisasi/AdSense; tidak membatasi jangkauan penonton berbahasa Inggris).
+- **Pengaturan Default YouTube Shorts**:
+  - Audience: `No, it's not made for kids`
+  - Video language: `English`
+  - Category: `Education`
+  - Subtitles: Tidak perlu upload ulang (caption sudah tertanam di video)
+  - Related video: Opsional (tautkan ke episode terkait lainnya)
+- **Pengaturan Default Instagram / TikTok / Facebook**:
+  - Instagram `Add AI label`: Mati (animasi 3D kode Three.js prosedural, bukan AI video generator)
+  - Instagram `Auto-generated captions`: Mati (caption sudah tertanam di video)
+  - Facebook: Upload sebagai **Reel** (bukan post video biasa)
+- **Jam Upload Terbaik (Target Penonton Berbahasa Inggris US/UK/EU, dalam WIB / GMT+0700)**:
+  - **Prioritas Utama (1–2 video/hari)**:
+    - `19.00 WIB` — Jam sarapan/berangkat kerja US East (`07.00 EST`) & jam makan siang UK/Eropa (`12.00–13.00 UTC/CET`)
+    - `07.00 WIB` — Prime evening US (`19.00 EST` / `16.00 PST`)
+    - `23.30 WIB` — Makan siang US East (`11.30 EST`) & sore menjelang pulang kerja UK/Eropa (`16.30–17.30 UTC/CET`)
+  - **Prime Evening UK/EU + Sore US**: `03.30 WIB` (`15.30 EST` / `20.30 UTC`)
+  - **Jam yang Sebaiknya Dihindari (terutama untuk 1 video/hari)**: `11.00–16.30 WIB` (dini hari `00.00–05.30 EST` di AS & pagi sepi di Eropa)
+- **Pola Slot Jadwal (WIB / GMT+0700) untuk 3-5 Video/Hari**:
+  - 3 video/hari: `07.00`, `19.00`, `01.00` WIB
+  - 4 video/hari: `03.30`, `07.30`, `19.00`, `23.30` WIB
+  - 5 video/hari: `03.00`, `07.00`, `17.30`, `19.30`, `23.30` WIB
+
+---
+
+## Episode 1: How Supermarkets Turn $3 Milk Into $40
+- **Video**: `01_milk_corner_trap/01_milk_corner_trap.mp4` (`50,12s`)
+- **Cover**: `01_milk_corner_trap/cover_1080p.jpg`
+
+### YouTube Shorts
+- **Title**:
+```text
+How Supermarkets Turn $3 Milk Into $40
+```
+- **Description**:
+```text
+Supermarkets don't hide milk, eggs, and bread at the back wall by accident. It's a layout design called a forced path: putting daily essentials as far from the door as possible makes you walk past high-margin snacks twice—turning one $3 milk run into chips ($7.50), cookies ($8), soda ($11), and chocolates ($12) for a $41.50 receipt.
+
+#supermarket #psychology #marketingtricks #shorts
+```
+- **Tags**:
+```text
+how supermarkets turn 3 milk into 40, why milk is at the back of the store, supermarket layout trick, forced path retail, grocery store psychology, consumer psychology, impulse buying, hidden store traps, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Which store aisle traps you every time even when you only came in for one thing?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+How Supermarkets Turn $3 Milk Into $40
+
+Supermarkets don't hide milk, eggs, and bread at the back wall by accident. Putting daily essentials at the far back wall forces you past snack aisles twice—turning $3 milk into $7.50 chips, $8 cookies, $11 soda, and $12 chocolates ($41.50 total).
+
+#supermarket #psychology #marketingtricks #reels
+```
+
+### TikTok
+- **Description**:
+```text
+How Supermarkets Turn $3 Milk Into $40. Putting milk at the very back wall forces you past snack endcaps twice—turning a $3 milk run into chips, cookies, soda, and chocolates for $41.50. #supermarket #psychology #marketingtricks #learnontiktok
+```
+
+---
+
+## Episode 2: Why Traffic Stops With Zero Crash (Phantom Traffic Jam)
+- **Video**: `02_phantom_traffic_jam/02_phantom_traffic_jam.mp4` (`32,98s`)
+- **Cover**: `02_phantom_traffic_jam/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `23.30 WIB` / `03.30 WIB` / `07.00 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+Why Traffic Stops With Zero Crash (Phantom Traffic Jam)
+```
+- **Description**:
+```text
+Ever sit in bumper-to-bumper traffic only to find the road ahead completely empty? One tiny brake tap from one driver triggers a chain reaction: each driver behind reacts slightly late and brakes a little harder, sending a domino wave backward into a full stop long after the first car drives away. Keeping a two-car gap absorbs the wave.
+
+#traffic #psychology #everydayscience #shorts
+```
+- **Tags**:
+```text
+why traffic stops for no reason, phantom traffic jam, traffic wave explained, brake tap traffic jam, why highways stop with no crash, driving psychology, traffic physics, everyday science, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+What's the weirdest traffic jam you've hit where the road ahead was completely empty?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+Why Traffic Stops With Zero Crash (Phantom Traffic Jam)
+
+One tiny brake tap can lock a whole lane into a standstill with zero crash. Each driver behind reacts a fraction late and brakes harder, sending a domino stop wave backward long after car one drives away. Leaving a two-car gap absorbs the wave.
+
+#traffic #psychology #everydayscience #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Why Traffic Stops With Zero Crash (Phantom Traffic Jam). One tiny brake tap makes every driver behind react late and brake harder, sending a domino wave backward until traffic stops. Keep a two-car gap to absorb it. #traffic #psychology #everydayscience #learnontiktok
+```
+
+---
+
+## Episode 3: Why Adding Lanes Rarely Fixes Traffic (Long-Form 16:9)
+- **Video**: `03_why_lanes_rarely_fix_traffic/03_why_lanes_rarely_fix_traffic.mp4` (`240,32s` / `4:00`, `1920×1080 @ 30fps`)
+- **Thumbnail Utama (A)**: `03_why_lanes_rarely_fix_traffic/thumbnail_A.jpg` (`2 → 4 LANES / SAME JAM`)
+- **Thumbnail Cadangan (B)**: `03_why_lanes_rarely_fix_traffic/thumbnail_B.jpg` (`83 → 92 / BRAESS'S PARADOX`)
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` atau `23.30 WIB` (target audiens long-form US/UK/EU)
+
+### YouTube (Long-Form 16:9)
+- **Title**:
+```text
+Why Adding Lanes Rarely Fixes Traffic
+```
+- **Description**:
+```text
+Why does widening a highway so often fail to clear congestion? We look at an economics study of 228 US metropolitan areas (1983–2003), Dietrich Braess's 1968 network paradox where adding a shortcut slows everyone down, and what happened when Seoul removed an elevated expressway to restore the Cheonggyecheon stream.
+
+Chapters:
+0:00 Why Widening Highways Fails
+0:20 The 228-City Interstate Study (Duranton & Turner)
+0:51 Where the Extra Traffic Comes From
+1:31 Why a Shortcut Can Slow Everyone Down (Braess's Paradox)
+2:29 What Happened When Seoul Removed an Expressway
+3:27 What Actually Manages Traffic (Congestion Pricing & Tradeoffs)
+
+This video is a simplified explainer. Figures are from the sources below; the citywide Seoul ridership numbers (2003–2008) are broader context alongside bus reform and downtown car restraint, not proof of a single cause.
+
+Sources:
+- Duranton & Turner (2011), "The Fundamental Law of Road Congestion: Evidence from US Cities", American Economic Review 101(6), 2616–2652.
+- Braess (1968), "Über ein Paradoxon aus der Verkehrsplanung", Unternehmensforschung 12, 258–268; English translation by Braess, Nagurney & Wakolbinger, Transportation Science 39(4), 2005, 446–450.
+- Chung, Hwang & Bae (2012), "The loss of road capacity and self-compliance: Lessons from the Cheonggyecheon stream restoration", Transport Policy 21, 165–178.
+- Landscape Performance Series, "Cheonggyecheon Stream Restoration Project".
+
+#traffic #urbanplanning #economics #induceddemand #explainer
+```
+- **Tags**:
+```text
+why adding lanes doesnt fix traffic, why adding lanes rarely fixes traffic, induced demand explained, braess paradox explained, fundamental law of road congestion, duranton turner, cheonggyecheon expressway removal, urban planning, traffic economics, congestion pricing, kubiklore
+```
+- **Pinned Comment**:
+```text
+Has a road widening near you actually fixed traffic, or did it fill right back up within a few years?
+```
+- **Related Video**: Tautkan Shorts **Ep 02 (`Why Traffic Stops With Zero Crash`)** ke video panjang ini melalui fitur YouTube Studio *Related video*.
