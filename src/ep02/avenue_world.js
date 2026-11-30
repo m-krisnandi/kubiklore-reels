@@ -277,7 +277,7 @@ export function buildAvenueWorld(scene) {
   }
   scene.add(cloudGroup);
 
-  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 0.76);
+  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 1.15);
   scene.add(hemi);
 
   const sun = new THREE.DirectionalLight(PALETTE.lighting.sunKey, 2.15);

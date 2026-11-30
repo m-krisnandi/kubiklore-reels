@@ -161,3 +161,46 @@ why adding lanes doesnt fix traffic, why adding lanes rarely fixes traffic, indu
 Has a road widening near you actually fixed traffic, or did it fill right back up within a few years?
 ```
 - **Related Video**: Tautkan Shorts **Ep 02 (`Why Traffic Stops With Zero Crash`)** ke video panjang ini melalui fitur YouTube Studio *Related video*.
+
+## Episode 4: Every Lift Has a Mirror — And It's Not for Your Hair
+- **Video**: `04_elevator_mirror/04_elevator_mirror.mp4` (`~39,8s`)
+- **Cover**: `04_elevator_mirror/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+Every Lift Has a Mirror — And It's Not for Your Hair
+```
+- **Description**:
+```text
+Every lift has a mirror, and almost nobody knows it isn't there for looks. A person in a wheelchair can't turn around inside a small metal box, so engineers put a mirror on the wall instead: you look behind you and reverse straight out. Then they noticed something else. Waiting in a lift makes time crawl — and standing in front of a mirror, the same wait feels shorter. Half accessibility, half vanity.
+
+#hiddendesign #psychology #elevator #everydayscience #shorts
+```
+- **Tags**:
+```text
+why do elevators have mirrors, elevator mirror trick, why lifts have mirrors, elevator design explained, accessibility design, wheelchair lift turning radius, perceived wait time, hidden design of everyday things, psychology of waiting, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Next time you're in a lift, check how many people look at the mirror before they look at the floor. Then tell me which hidden design you use every day and never notice.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+Every Lift Has a Mirror — And It's Not for Your Hair
+
+A wheelchair can't turn around inside a small metal box, so engineers put a mirror on the wall: you look behind you and reverse out. Then they noticed the same wait feels shorter in front of a mirror. Half accessibility, half vanity.
+
+#hiddendesign #psychology #elevator #everydayscience #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Every lift has a mirror and it's not for your hair. A wheelchair can't turn in a small box, so you look behind you and reverse out — and the same wait just feels shorter. #hiddendesign #psychology #elevator #learnontiktok
+```
+
+---

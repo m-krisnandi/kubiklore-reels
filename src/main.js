@@ -40,7 +40,7 @@ async function boot() {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.08;
+  renderer.toneMappingExposure = 1.35;
   container.insertBefore(renderer.domElement, container.firstChild);
 
   const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 200);
@@ -398,6 +398,8 @@ if (ep === '02') {
   import('./ep02/main.js');
 } else if (ep === '03') {
   import('./ep03/main.js');
+} else if (ep === '04') {
+  import('./ep04/main.js');
 } else {
   boot();
 }

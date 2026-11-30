@@ -622,7 +622,7 @@ export function buildWorld(scene) {
   storeGroup.add(shortcutGroup);
 
   // 8. Balanced 3-Point Lighting Rig
-  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 0.92);
+  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 1.25);
   scene.add(hemi);
 
   const sunKey = new THREE.DirectionalLight(PALETTE.lighting.sunKey, 1.35);
@@ -638,9 +638,9 @@ export function buildWorld(scene) {
   sunKey.shadow.bias = -0.0005;
   scene.add(sunKey);
 
-  const storeFill1 = new THREE.PointLight(PALETTE.lighting.storePractical, 1.15, 16, 1.4);
+  const storeFill1 = new THREE.PointLight(PALETTE.lighting.storePractical, 2.10, 18, 1.3);
   storeFill1.position.set(-1.2, 3.3, -2.5);
-  const storeFill2 = new THREE.PointLight(PALETTE.lighting.storePractical, 0.95, 14, 1.4);
+  const storeFill2 = new THREE.PointLight(PALETTE.lighting.storePractical, 1.85, 16, 1.3);
   storeFill2.position.set(2.5, 3.2, -0.5);
   const coolerLight = new THREE.PointLight(PALETTE.lighting.coolerPractical, 0.9, 10, 1.5);
   coolerLight.position.set(-1.2, 2.6, -6.8);

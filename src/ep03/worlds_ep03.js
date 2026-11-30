@@ -244,7 +244,7 @@ export function buildEp03Worlds(scene) {
   });
   scene.add(new THREE.Mesh(skyGeo, skyMat));
 
-  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 0.80);
+  const hemi = new THREE.HemisphereLight(PALETTE.lighting.hemiSky, PALETTE.lighting.hemiGround, 1.15);
   scene.add(hemi);
 
   const sun = new THREE.DirectionalLight(PALETTE.lighting.sunKey, 2.15);

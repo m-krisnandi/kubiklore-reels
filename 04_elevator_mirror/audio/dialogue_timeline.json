@@ -1,0 +1,115 @@
+{
+  "totalDurationSec": 39.78,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "Every lift has a mirror. And it is not for your hair.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 3.312,
+      "endSec": 3.312
+    },
+    {
+      "id": "line_02_trick",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Designers call it the mirror trick. The reason is hiding in the doorway.",
+      "wavFile": "line_02_trick.wav",
+      "startSec": 3.472,
+      "durationSec": 4.344,
+      "endSec": 7.816
+    },
+    {
+      "id": "line_03_turn",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "A wheelchair cannot turn around inside a small metal box.",
+      "wavFile": "line_03_turn.wav",
+      "startSec": 7.976,
+      "durationSec": 3.6,
+      "endSec": 11.576
+    },
+    {
+      "id": "line_04_reverse",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "So engineers put a mirror on the wall: look behind you, and reverse out.",
+      "wavFile": "line_04_reverse.wav",
+      "startSec": 11.716,
+      "durationSec": 4.464,
+      "endSec": 16.18
+    },
+    {
+      "id": "line_05_crawl",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "But then they noticed something else. Waiting in a lift makes time crawl.",
+      "wavFile": "line_05_crawl.wav",
+      "startSec": 16.36,
+      "durationSec": 4.008,
+      "endSec": 20.368
+    },
+    {
+      "id": "line_06_feels",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Add a mirror, and the same wait feels shorter. Not a single second changed.",
+      "wavFile": "line_06_feels.wav",
+      "startSec": 20.508,
+      "durationSec": 4.44,
+      "endSec": 24.948
+    },
+    {
+      "id": "line_07_floor",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "People stopped staring at the floor. They fixed their hair instead.",
+      "wavFile": "line_07_floor.wav",
+      "startSec": 25.108,
+      "durationSec": 3.864,
+      "endSec": 28.972
+    },
+    {
+      "id": "line_08_both",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "So it stayed. Half accessibility. Half vanity.",
+      "wavFile": "line_08_both.wav",
+      "startSec": 29.132,
+      "durationSec": 3.696,
+      "endSec": 32.828
+    },
+    {
+      "id": "line_09_years",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "It has been watching you fix your hair for thirty years.",
+      "wavFile": "line_09_years.wav",
+      "startSec": 32.968,
+      "durationSec": 2.808,
+      "endSec": 35.776
+    },
+    {
+      "id": "line_10_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Which hidden design do you use every day, and never notice?",
+      "wavFile": "line_10_cta.wav",
+      "startSec": 35.956,
+      "durationSec": 3.624,
+      "endSec": 39.58
+    }
+  ]
+}
