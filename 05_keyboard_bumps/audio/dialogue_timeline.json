@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 40.97,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "Every keyboard has two tiny bumps. They are not for typing.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 3.72,
+      "endSec": 3.72
+    },
+    {
+      "id": "line_02_look",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Look down. The F key and the J key each carry one.",
+      "wavFile": "line_02_look.wav",
+      "startSec": 3.88,
+      "durationSec": 3.408,
+      "endSec": 7.288
+    },
+    {
+      "id": "line_03_blind",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "A blind typist cannot see the keys, so the bumps mark where both hands start.",
+      "wavFile": "line_03_blind.wav",
+      "startSec": 7.428,
+      "durationSec": 4.512,
+      "endSec": 11.94
+    },
+    {
+      "id": "line_04_homerow",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Eight fingers rest across that row. It is called the home row.",
+      "wavFile": "line_04_homerow.wav",
+      "startSec": 12.1,
+      "durationSec": 3.744,
+      "endSec": 15.844
+    },
+    {
+      "id": "line_05_short",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "From there, every key is one short move away. Find the bumps, and you never look down again.",
+      "wavFile": "line_05_short.wav",
+      "startSec": 15.984,
+      "durationSec": 5.568,
+      "endSec": 21.552
+    },
+    {
+      "id": "line_06_origin",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "But the bumps were not added to sell keyboards. They were added so blind workers could type as fast as anyone.",
+      "wavFile": "line_06_origin.wav",
+      "startSec": 21.712,
+      "durationSec": 6.048,
+      "endSec": 27.76
+    },
+    {
+      "id": "line_07_everywhere",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Now every laptop, every cheap keyboard, every cash register carries them.",
+      "wavFile": "line_07_everywhere.wav",
+      "startSec": 27.92,
+      "durationSec": 4.584,
+      "endSec": 32.504
+    },
+    {
+      "id": "line_08_thumbs",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "You have run your fingers over them a thousand times, and never once noticed.",
+      "wavFile": "line_08_thumbs.wav",
+      "startSec": 32.644,
+      "durationSec": 4.344,
+      "endSec": 36.988
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Which hidden design do you use every day, and never notice?",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 37.148,
+      "durationSec": 3.624,
+      "endSec": 40.772
+    }
+  ]
+}

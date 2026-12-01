@@ -204,3 +204,47 @@ Every lift has a mirror and it's not for your hair. A wheelchair can't turn in a
 ```
 
 ---
+
+## Episode 5: The Two Bumps on Your Keyboard — And They're Not for Typing
+
+- **File video**: `05_keyboard_bumps/05_keyboard_bumps.mp4` (1080x1920, 30 fps, ±41 detik)
+- **Cover**: `05_keyboard_bumps/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Two Bumps on Your Keyboard — And They're Not for Typing
+```
+- **Description**:
+```text
+Run your finger across the F and J keys. There are two tiny raised bars there, and they have nothing to do with typing faster. They were added in the 1970s so that blind typists could place eight fingers on the right row without looking — the same bumps shipped on every cheap keyboard ever since, because a standard nobody can see is a standard nobody notices.
+
+#hiddendesign #keyboard #accessibility #everydayscience #shorts
+```
+- **Tags**:
+```text
+why do f and j keys have bumps, keyboard bumps explained, tactile bumps keyboard, home row keys, accessibility design, blind typists, hidden design of everyday things, keyboard secrets, f j keys, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Feel your keyboard right now. F and J, one bar each. Then tell me which hidden design you use every day and never notice.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Two Bumps on Your Keyboard — And They're Not for Typing
+
+The raised bars on F and J were added so blind typists could find the home row without looking. Then the bumps shipped on every cheap keyboard ever since. A standard nobody can see is a standard nobody notices.
+
+#hiddendesign #keyboard #accessibility #everydayscience #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The bumps on F and J aren't for typing. They're so blind typists can find the home row without looking — and now every keyboard has them. #hiddendesign #keyboard #accessibility #learnontiktok
+```
+
+---
