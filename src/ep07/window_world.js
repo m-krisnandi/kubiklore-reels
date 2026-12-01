@@ -416,8 +416,9 @@ function diagramTexture() {
   }
 
   g.fillStyle = 'rgba(238,244,251,0.8)';
-  g.font = '700 30px "Helvetica Neue", Arial, sans-serif';
-  g.fillText('1 mm bleed hole', holeX + 10, holeY - 190);
+  g.font = '700 28px "Helvetica Neue", Arial, sans-serif';
+  g.textAlign = 'center';
+  g.fillText('the hole is about 1 mm across', 450, 952);
 
   return tex(c);
 }

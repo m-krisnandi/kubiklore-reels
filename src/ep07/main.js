@@ -11,10 +11,10 @@ const SHOTS = [
   { pos: [0.0, 0.26, 2.06], look: [0.0, 0.20, 0.0], fov: 50, hud: 'YOUR WINDOW, IN FLIGHT', stage: 'window' },
   { pos: [0.0, 0.22, 1.95], look: [0.0, 0.30, -0.45], fov: 42, hud: 'THREE PANES', stage: 'diagram' },
   { pos: [0.28, 0.06, 1.35], look: [0.12, 0.06, -0.45], fov: 34, hud: 'PRESSURE PUSHES OUT', stage: 'diagram' },
-  { pos: [0.0, 0.22, 1.95], look: [0.0, 0.30, -0.45], fov: 42, hud: 'THE SPARE PANE', stage: 'diagram' },
+  { pos: [0.02, 0.10, 0.52], look: [0.0, HOLE_Y + 0.02, -0.06], fov: 36, hud: 'BLEED HOLE', stage: 'window' },
+  { pos: [0.0, 0.20, 2.30], look: [0.0, 0.24, -0.45], fov: 42, hud: '', stage: 'diagram' },
+  { pos: [-0.10, 0.12, 1.15], look: [0.0, HOLE_Y + 0.02, -0.08], fov: 40, hud: 'TOO SMALL TO MATTER', stage: 'window' },
   { pos: [0.05, 0.16, 0.62], look: [0.0, HOLE_Y + 0.03, -0.06], fov: 40, hud: 'NO HOLE, FOGGED GLASS', stage: 'window' },
-  { pos: [-0.20, 0.34, 1.80], look: [0.0, 0.30, -0.45], fov: 44, hud: 'SCRATCH · MIDDLE · OUTER', stage: 'diagram' },
-  { pos: [-0.55, 0.42, 2.35], look: [0.0, 0.16, 0.0], fov: 50, hud: 'A HEAVY WINDOW', stage: 'window' },
   { pos: [0.0, -0.16, 0.42], look: [0.0, HOLE_Y, -0.10], fov: 34, hud: '', stage: 'window' },
 ];
 
@@ -35,6 +35,10 @@ function makeOverlay() {
       font-size: clamp(13px, 1.95vw, 25px); font-weight: 800; letter-spacing: .13em;
       padding: 7px 15px; border-radius: 8px; text-transform: uppercase;
       border-left: 4px solid #ffd75e; opacity: 0;
+    }
+    #caption-box {
+      font-size: clamp(20px, 4.0vw, 52px) !important;
+      line-height: 1.30;
     }
     #ep07-vignette {
       position: absolute; inset: 0; pointer-events: none; z-index: 5;
@@ -126,7 +130,7 @@ async function bootEp07() {
 
 
 
-    world.frost.material.opacity = shot === 5 ? Math.min(1, (t - shotStart) * 0.9) * 0.62 : 0;
+    world.frost.material.opacity = shot === 7 ? Math.min(1, (t - shotStart) * 0.9) * 0.62 : 0;
 
     if (shot === 0 || shot === 8) {
       world.holeRing.material.opacity = 0.55 + Math.sin(t * 3.4) * 0.35;
