@@ -248,3 +248,47 @@ The bumps on F and J aren't for typing. They're so blind typists can find the ho
 ```
 
 ---
+
+## Episode 6: The Arrow Next to Your Fuel Gauge
+
+- **File video**: `06_fuel_gauge_arrow/06_fuel_gauge_arrow.mp4` (1080x1920, 30 fps, ±44 detik)
+- **Cover**: `06_fuel_gauge_arrow/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Tiny Arrow Next to Your Fuel Gauge — It's Not Decoration
+```
+- **Description**:
+```text
+There is a small triangle beside the fuel gauge, and almost nobody knows what it does. It tells you which side of the car the fuel door is on — before you pull up to the pump. It came from one rainy morning in 1986, when a Ford interior designer filled a borrowed company car from the wrong side and went back to his office to write a one page memo. Ford approved it that year, put it in cars from 1989, and every other brand copied it. No law requires it.
+
+#hiddendesign #cardesign #drivingtips #everydayscience #shorts
+```
+- **Tags**:
+```text
+fuel gauge arrow, gas cap side, which side is my gas tank, fuel door arrow, hidden design, car design secrets, ford 1986, driving tips, rental car tips, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Go look at your dashboard. The arrow next to the fuel gauge tells you which side the fuel door is on. Left or right for your car?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Tiny Arrow Next to Your Fuel Gauge — It's Not Decoration
+
+That little triangle tells you which side the fuel door is on, so you never pull up to the pump on the wrong side again. It came from a rainy morning in 1986 and one Ford designer's one page memo. No law requires it — every carmaker just copied it.
+
+#hiddendesign #cardesign #drivingtips #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The arrow next to your fuel gauge is not decoration. It tells you which side the fuel door is on. #hiddendesign #cardesign #drivingtips #learnontiktok
+```
+
+---

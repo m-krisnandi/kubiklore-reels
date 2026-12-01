@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 44.02,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "There is a small arrow next to your fuel gauge. It is not decoration.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 4.152,
+      "endSec": 4.152
+    },
+    {
+      "id": "line_02_look",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Look at it the next time you drive a car that is not yours.",
+      "wavFile": "line_02_look.wav",
+      "startSec": 4.312,
+      "durationSec": 3.264,
+      "endSec": 7.576
+    },
+    {
+      "id": "line_03_side",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It points to the side of the car where the fuel door sits.",
+      "wavFile": "line_03_side.wav",
+      "startSec": 7.716,
+      "durationSec": 3.048,
+      "endSec": 10.764
+    },
+    {
+      "id": "line_04_rain",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "That idea came from one bad morning. Rain, a borrowed car, and a pump on the wrong side.",
+      "wavFile": "line_04_rain.wav",
+      "startSec": 10.924,
+      "durationSec": 5.28,
+      "endSec": 16.204
+    },
+    {
+      "id": "line_05_ford",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "The man was a Ford interior designer. He went back to his office still soaked, and wrote a one page memo.",
+      "wavFile": "line_05_ford.wav",
+      "startSec": 16.344,
+      "durationSec": 6.336,
+      "endSec": 22.68
+    },
+    {
+      "id": "line_06_memo",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Put a marker beside the gauge, he wrote, that shows which side the filler door is on.",
+      "wavFile": "line_06_memo.wav",
+      "startSec": 22.84,
+      "durationSec": 4.512,
+      "endSec": 27.352
+    },
+    {
+      "id": "line_07_1989",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Ford approved it that year. The arrow reached showrooms in nineteen eighty nine.",
+      "wavFile": "line_07_1989.wav",
+      "startSec": 27.512,
+      "durationSec": 4.512,
+      "endSec": 32.024
+    },
+    {
+      "id": "line_08_law",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "No law requires it. Every other carmaker copied it anyway, because it solves a problem everyone has.",
+      "wavFile": "line_08_law.wav",
+      "startSec": 32.164,
+      "durationSec": 6.12,
+      "endSec": 38.284
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "The little pump icon is not reliable. The arrow is. So which side is your car on?",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 38.444,
+      "durationSec": 5.376,
+      "endSec": 43.82
+    }
+  ]
+}
