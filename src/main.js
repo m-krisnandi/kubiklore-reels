@@ -404,6 +404,8 @@ if (ep === '02') {
   import('./ep05/main.js');
 } else if (ep === '06') {
   import('./ep06/main.js');
+} else if (ep === '07') {
+  import('./ep07/main.js');
 } else {
   boot();
 }

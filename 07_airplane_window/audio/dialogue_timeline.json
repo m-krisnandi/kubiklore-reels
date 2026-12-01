@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 39.8,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "There is a tiny hole in the airplane window. It is not a defect.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 4.032,
+      "endSec": 4.032
+    },
+    {
+      "id": "line_02_mm",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It sits in the middle pane, and it is about one millimetre across.",
+      "wavFile": "line_02_mm.wav",
+      "startSec": 4.192,
+      "durationSec": 3.528,
+      "endSec": 7.72
+    },
+    {
+      "id": "line_03_pressure",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "At cruise, the air outside is three times thinner than the air you are breathing.",
+      "wavFile": "line_03_pressure.wav",
+      "startSec": 7.86,
+      "durationSec": 4.128,
+      "endSec": 11.988
+    },
+    {
+      "id": "line_04_outer",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "So the cabin pushes outward, hard. The outer pane takes all of it.",
+      "wavFile": "line_04_outer.wav",
+      "startSec": 12.148,
+      "durationSec": 4.344,
+      "endSec": 16.492
+    },
+    {
+      "id": "line_05_bleed",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "The hole bleeds cabin air into the gap, so the middle pane carries almost nothing.",
+      "wavFile": "line_05_bleed.wav",
+      "startSec": 16.632,
+      "durationSec": 4.248,
+      "endSec": 20.88
+    },
+    {
+      "id": "line_06_spare",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "That makes it a spare. If a bird or hail cracks the outer pane, the middle one holds.",
+      "wavFile": "line_06_spare.wav",
+      "startSec": 21.04,
+      "durationSec": 5.16,
+      "endSec": 26.2
+    },
+    {
+      "id": "line_07_time",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "And the hole is too small to empty the cabin quickly, so the crew has time to descend.",
+      "wavFile": "line_07_time.wav",
+      "startSec": 26.36,
+      "durationSec": 4.896,
+      "endSec": 31.256
+    },
+    {
+      "id": "line_08_fog",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "It also keeps the gap dry, so the glass does not fog from the inside.",
+      "wavFile": "line_08_fog.wav",
+      "startSec": 31.396,
+      "durationSec": 3.888,
+      "endSec": 35.284
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Three panes. One millimetre. Look at it on your next flight.",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 35.444,
+      "durationSec": 4.152,
+      "endSec": 39.596
+    }
+  ]
+}

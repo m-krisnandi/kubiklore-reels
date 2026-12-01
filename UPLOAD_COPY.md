@@ -292,3 +292,47 @@ The arrow next to your fuel gauge is not decoration. It tells you which side the
 ```
 
 ---
+
+## Episode 7: The Hole in the Airplane Window
+
+- **File video**: `07_airplane_window/07_airplane_window.mp4` (1080x1920, 30 fps, ±40 detik)
+- **Cover**: `07_airplane_window/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+There's a Tiny Hole in the Airplane Window — Here's Why
+```
+- **Description**:
+```text
+Look at the window next to your seat. Near the bottom there is a small hole, about one millimetre across, and it is not a fault. It sits in the middle of three panes. At cruise, the air outside is about three times thinner than the cabin, and the outer pane takes that whole load. The hole lets cabin air into the gap so the middle pane carries almost nothing — it is the spare, in case the outer one cracks. It also keeps the gap dry, so the glass never fogs. A hole the size of a pin does both jobs.
+
+#hiddendesign #aviation #airplane #everydayscience #shorts
+```
+- **Tags**:
+```text
+why airplane windows have a hole, airplane window hole explained, bleed hole, window pane, aviation facts, hidden design, aircraft engineering, flight facts, travel facts, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Next flight, look at the bottom of the window: one small hole in the middle pane. Three panes, one spare. What else on a plane did you always assume was a defect?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Hole in the Airplane Window — Here's Why
+
+That tiny hole near the bottom of the window is a bleed hole in the middle pane. It equalises pressure across the glass and keeps the gap dry, so the pane never fogs. Three panes, one of them a spare.
+
+#hiddendesign #aviation #airplane #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The hole in the airplane window is not a defect. It is the reason the window has a spare pane. #aviation #airplane #hiddendesign #learnontiktok
+```
+
+---
