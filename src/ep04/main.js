@@ -110,6 +110,7 @@ async function bootEp04() {
   const cast = createCast();
   const castMirror = createCast();
   const castPassenger = createCast();
+  const castPassengerMirror = createCast();
 
   const people = new THREE.Group();
   scene.add(people);
@@ -117,11 +118,13 @@ async function bootEp04() {
   mirrorPeople.scale.set(1, 1, -1);
   mirrorPeople.position.set(0, 0, world.mirrorZ * 2);
   scene.add(mirrorPeople);
+  const chairMirror = world.chair.clone(true);
+  mirrorPeople.add(chairMirror);
 
   const actors = [
     { rig: cast.leo, mrig: castMirror.leo, x: -0.28, z: -0.55, kind: 'leo' },
-    { rig: cast.mina, mrig: castMirror.mina, x: 0.95, z: -0.3, kind: 'mina' },
-    { rig: cast.pakHendra, mrig: castMirror.pakHendra, x: -1.35, z: -0.2, kind: 'hendra' },
+    { rig: cast.mina, mrig: castMirror.mina, x: 1.05, z: -0.3, kind: 'mina' },
+    { rig: cast.pakHendra, mrig: castMirror.pakHendra, x: -1.62, z: -0.2, kind: 'hendra' },
   ];
   const blobTex = (() => {
     const c = document.createElement('canvas');
@@ -154,9 +157,11 @@ async function bootEp04() {
 
   const passenger = castPassenger.pakHendra;
   scene.add(passenger.root);
+  const passengerMirror = castPassengerMirror.pakHendra;
+  mirrorPeople.add(passengerMirror.root);
 
   function poseSeated(rig, x, z, rotY) {
-    applyBlockyPose(rig, { time: 0, x, z, rotY, surfaceTopY: 0.56, speed: 0, headPitch: 0.04 });
+    applyBlockyPose(rig, { time: 0, x, z, rotY, surfaceTopY: 0.56 - 0.725, speed: 0, headPitch: 0.04 });
     for (const side of ['left', 'right']) {
       rig.pivots[`${side}Hip`].rotation.x = -1.42;
       rig.pivots[`${side}Knee`].rotation.x = 1.4;
@@ -242,11 +247,11 @@ async function bootEp04() {
       if (fixing) {
         const w = 0.5 + 0.5 * Math.sin(t * 2.6 + a.x * 2.2);
         for (const rig of [a.rig, a.mrig]) {
-          rig.pivots.rightShoulder.rotation.set(-2.1 + w * 0.12, 0, 0.38);
-          rig.pivots.rightElbow.rotation.x = 1.78;
-          rig.pivots.rightWrist.rotation.x = 0.28 + w * 0.3;
-          rig.pivots.neck.rotation.x = -0.16;
-          rig.pivots.neck.rotation.y = 0.05 * Math.sin(t * 1.4);
+          rig.pivots.rightShoulder.rotation.set(-2.9 + w * 0.05, 0.42, 0.02);
+          rig.pivots.rightElbow.rotation.x = 1.18 + w * 0.1;
+          rig.pivots.rightWrist.rotation.x = -0.5 + w * 0.16;
+          rig.pivots.neck.rotation.x = -0.12;
+          rig.pivots.neck.rotation.y = 0.14 + 0.04 * Math.sin(t * 1.4);
         }
       }
     }
@@ -269,13 +274,19 @@ async function bootEp04() {
     const chairVisible = stage === 'cutaway' && shot !== 9;
     world.chair.visible = chairVisible;
     passenger.root.visible = chairVisible;
+    chairMirror.visible = chairVisible;
+    passengerMirror.root.visible = chairVisible;
     if (chairVisible) {
       const k = shot === 3 ? smoothstep(lineStart(3), lineStart(3) + 2.4, t) : 0;
       const cx = lerp(0.55, -0.75, k);
       const cz = lerp(1.15, -0.45, k);
+      const chairYaw = lerp(-0.1, 0.55, k);
       world.chair.position.set(cx, 0, cz);
-      world.chair.rotation.y = lerp(-0.1, 0.55, k);
-      poseSeated(passenger, cx, cz + 0.03, 0.0);
+      world.chair.rotation.y = chairYaw;
+      chairMirror.position.set(cx, 0, cz);
+      chairMirror.rotation.y = chairYaw;
+      poseSeated(passenger, cx, cz, chairYaw);
+      poseSeated(passengerMirror, cx, cz, chairYaw);
     }
 
     const open = stage === 'doors' ? smoothstep(lineStart(9), lineStart(9) + 0.8, t) : 0;
