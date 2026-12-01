@@ -1,0 +1,87 @@
+import json
+import os
+import subprocess
+
+EP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUDIO_DIR = os.path.join(EP_DIR, "audio")
+OUT_DIR = os.path.join(EP_DIR, "output")
+os.makedirs(OUT_DIR, exist_ok=True)
+
+with open(os.path.join(AUDIO_DIR, "dialogue_timeline.json"), "r") as f:
+    tl = json.load(f)
+
+total_dur = tl["totalDurationSec"]
+lines = tl["lines"]
+
+def start_of(line_id, fallback):
+    line = next((l for l in lines if l["id"] == line_id), None)
+    return int(round(((line["startSec"]) if line else fallback) * 1000))
+
+# Soft plastic snap as the bead shell opens, and a short warm tick when the
+# ferrite is revealed as the heat sink.
+snap_ms = start_of("line_02_ferrite", 3.6) + 900
+tick_ms = start_of("line_06_heat", 23.5) + 1800
+
+cmd = ["ffmpeg", "-y"]
+filter_parts = []
+labels = []
+
+for idx, line in enumerate(lines):
+    wav_path = os.path.join(AUDIO_DIR, line["wavFile"])
+    cmd.extend(["-i", wav_path])
+    delay_ms = int(round(line["startSec"] * 1000))
+    lbl = f"s{idx}"
+    filter_parts.append(f"[{idx}:a]adelay={delay_ms}|{delay_ms}[{lbl}]")
+    labels.append(f"[{lbl}]")
+
+# Quiet room tone
+amb_idx = len(lines)
+cmd.extend([
+    "-f", "lavfi", "-t", f"{total_dur:.2f}",
+    "-i", "anoisesrc=color=pink:amplitude=0.005:sample_rate=48000",
+])
+filter_parts.append(
+    f"[{amb_idx}:a]highpass=f=120,lowpass=f=900,volume=0.26,"
+    f"afade=t=in:st=0:d=0.4,afade=t=out:st={max(0, total_dur - 0.6):.2f}:d=0.6[amb]"
+)
+
+snap_idx = amb_idx + 1
+cmd.extend([
+    "-f", "lavfi", "-t", f"{total_dur:.2f}",
+    "-i", "anoisesrc=color=white:amplitude=0.05:sample_rate=48000",
+])
+filter_parts.append(
+    f"[{snap_idx}:a]highpass=f=1200,lowpass=f=5200,volume=0.34,"
+    f"afade=t=out:st=0.04:d=0.06,adelay={snap_ms}|{snap_ms}[snap]"
+)
+tick_idx = amb_idx + 2
+cmd.extend([
+    "-f", "lavfi", "-t", f"{total_dur:.2f}",
+    "-i", "anoisesrc=color=brown:amplitude=0.04:sample_rate=48000",
+])
+filter_parts.append(
+    f"[{tick_idx}:a]lowpass=f=420,volume=0.30,"
+    f"afade=t=out:st=0.05:d=0.10,adelay={tick_ms}|{tick_ms}[tick]"
+)
+
+filter_parts.append("".join(labels) + f"amix=inputs={len(lines)}:duration=longest:normalize=0[speech_mono]")
+filter_parts.append("[speech_mono]aformat=channel_layouts=stereo[speech]")
+filter_parts.append("[amb]aformat=channel_layouts=stereo[amb_st]")
+filter_parts.append("[snap]aformat=channel_layouts=stereo[sn]")
+filter_parts.append("[tick]aformat=channel_layouts=stereo[tk]")
+filter_parts.append(
+    "[speech][amb_st][sn][tk]amix=inputs=4:duration=first:normalize=0,"
+    "alimiter=limit=0.88:attack=5:release=60[outa]"
+)
+
+cmd.extend([
+    "-filter_complex", ";".join(filter_parts),
+    "-map", "[outa]",
+    "-ar", "48000",
+    "-ac", "2",
+    "-c:a", "pcm_s16le",
+    os.path.join(OUT_DIR, "master_audio.wav"),
+])
+
+subprocess.run(cmd, check=True)
+print("Built Episode 8 master_audio.wav:", os.path.join(OUT_DIR, "master_audio.wav"))

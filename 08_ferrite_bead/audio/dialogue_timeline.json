@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 40.59,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "There is a lump on your charger cable, and it is not plastic.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 3.48,
+      "endSec": 3.48
+    },
+    {
+      "id": "line_02_ferrite",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Snap it open and you find a black ring of ferrite, iron oxide baked with other metals.",
+      "wavFile": "line_02_ferrite.wav",
+      "startSec": 3.64,
+      "durationSec": 5.184,
+      "endSec": 8.824
+    },
+    {
+      "id": "line_03_antenna",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Your cable is a very good antenna. It broadcasts the signals running inside it.",
+      "wavFile": "line_03_antenna.wav",
+      "startSec": 8.964,
+      "durationSec": 4.824,
+      "endSec": 13.788
+    },
+    {
+      "id": "line_04_noise",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "That noise leaks into radios, into wifi, and into anything with a screen nearby.",
+      "wavFile": "line_04_noise.wav",
+      "startSec": 13.948,
+      "durationSec": 4.728,
+      "endSec": 18.676
+    },
+    {
+      "id": "line_05_choke",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "The ferrite is a choke. High frequency noise hits it and simply cannot pass.",
+      "wavFile": "line_05_choke.wav",
+      "startSec": 18.816,
+      "durationSec": 4.56,
+      "endSec": 23.376
+    },
+    {
+      "id": "line_06_heat",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "And it does not bounce the noise back. The energy turns into a little heat.",
+      "wavFile": "line_06_heat.wav",
+      "startSec": 23.536,
+      "durationSec": 4.488,
+      "endSec": 28.024
+    },
+    {
+      "id": "line_07_place",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "It sits near the plug because that end of the cable radiates the hardest.",
+      "wavFile": "line_07_place.wav",
+      "startSec": 28.164,
+      "durationSec": 3.84,
+      "endSec": 32.004
+    },
+    {
+      "id": "line_08_modern",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Some cables skip the lump. The shield does the job instead.",
+      "wavFile": "line_08_modern.wav",
+      "startSec": 32.164,
+      "durationSec": 3.864,
+      "endSec": 36.028
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "One lump. And a cable that stops shouting. Check your own tonight.",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 36.168,
+      "durationSec": 4.224,
+      "endSec": 40.392
+    }
+  ]
+}

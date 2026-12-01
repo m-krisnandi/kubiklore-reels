@@ -336,3 +336,47 @@ The hole in the airplane window is not a defect. It is the reason the window has
 ```
 
 ---
+
+## Episode 8: The Lump on Your Charger Cable
+
+- **File video**: `08_ferrite_bead/08_ferrite_bead.mp4` (1080x1920, 30 fps, ±42 detik)
+- **Cover**: `08_ferrite_bead/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Lump on Your Charger Cable Is Not Plastic
+```
+- **Description**:
+```text
+That cylinder moulded onto your charger cable is not a grip and not a knot. Cut the plastic open and it is a black ring of ferrite, iron oxide baked with other metals. A cable is a very good antenna: it broadcasts whatever runs inside it, and that noise leaks into radios, wifi and screens. The ferrite is a choke. High frequency noise hits it and cannot pass, and the energy does not bounce back — it turns into a little heat inside the ring. That is why it sits near the plug, where the cable radiates hardest. Newer cables often skip it and meet the same limits with a braided shield instead. Same job, no lump.
+
+#hiddendesign #electronics #engineering #everydayscience #shorts
+```
+- **Tags**:
+```text
+ferrite bead, charger cable lump, why charger has a cylinder, ferrite choke, emi, cable antenna, hidden design, electronics explained, usb cable, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Pick up your charger tonight and look for the lump. If it has one, it is a ferrite choke doing radio quiet work. If it does not, the cable is probably shielded instead. Which cable did yours turn out to be?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Lump on Your Charger Cable Is Not Plastic
+
+Inside the plastic is a ferrite ring. Your cable acts like an antenna and broadcasts noise into radios, wifi and screens. The ferrite chokes that noise and turns it into a little heat. Newer cables use a braided shield instead — same job, no lump.
+
+#hiddendesign #electronics #engineering #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The lump on your charger cable is a ferrite choke. It eats the radio noise your cable would otherwise broadcast. #electronics #hiddendesign #learnontiktok
+```
+
+---
