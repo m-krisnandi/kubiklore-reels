@@ -380,3 +380,183 @@ The lump on your charger cable is a ferrite choke. It eats the radio noise your 
 ```
 
 ---
+
+## Episode 9: The Two Holes in Your Plug Are Not a Lock
+
+- **File video**: `09_plug_holes/09_plug_holes.mp4` (1080x1920, 30 fps, ±40 detik)
+- **Cover**: `09_plug_holes/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Two Holes in Your Plug Are Not a Lock
+```
+- **Description**:
+```text
+Look at the two brass pins on any plug and you will find a small round hole near the tip of each one. It looks like a lock, and everyone assumes it clicks into the socket. It does not. The hole is a manufacturing leftover. When the plug is moulded, the brass blades are held in the tool by two thin steel pins that pass through those holes, so the blades stay perfectly straight while the hot plastic sets around them. Take the pins out, and the hole stays. Older sockets did have a matching notch, but the hole was never the lock. It is the mark of the clamp that made the plug.
+```
+
+#hiddendesign #electronics #engineering #everydayscience #shorts
+```
+- **Tags**:
+```text
+plug prong holes, why do plugs have holes, plug pins hole, manufacturing, injection moulding, hidden design, electronics explained, plug, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Turn a plug over and look at the two pins. Those holes are where steel pins held the brass blades straight while the plastic was moulded. The socket notch came later, and it never used them as a lock. Did you think they clicked in too?
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Two Holes in Your Plug Are Not a Lock
+
+They look like they click into the socket. They do not. During moulding, two steel pins pass through the brass blades to keep them straight while the plastic sets. The hole is the mark of that clamp, and it never left.
+
+#hiddendesign #electronics #engineering #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The holes in your plug pins are not a lock. They are where steel pins held the blades straight while the plastic was moulded. #electronics #hiddendesign #learnontiktok
+```
+
+---
+
+## Episode 10: The Mesh on Your Microwave Door
+
+- **File video**: `10_microwave_mesh/10_microwave_mesh.mp4` (1080x1920, 30 fps, ±42 detik)
+- **Cover**: `10_microwave_mesh/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Mesh on Your Microwave Door Is Not a Screen
+```
+- **Description**:
+```text
+That perforated metal sheet on the door is not there so you can watch your food spin. It is a shield. A microwave oven runs at 2.45 gigahertz, which is a wave about 12 centimetres long. The holes in that mesh are roughly two millimetres across — sixty times smaller. A wave cannot squeeze through a gap far smaller than its own wavelength; it dies in the hole instead of passing through. And the metal itself is a near perfect mirror for it: the wave shoves the electrons in the sheet, and they throw it straight back at the magnetron. Visible light is a wave too, but at around 500 nanometres, so it walks through the same holes and lets you see inside. The one place leakage matters is the door edge, where a long thin slot could radiate — which is why the door seats against a metal lip all the way round.
+```
+
+#hiddendesign #physics #engineering #everydayscience #shorts
+```
+- **Tags**:
+```text
+microwave door mesh, faraday cage, why microwave has metal mesh, 2.45 ghz, wavelength, microwave radiation, hidden design, physics explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Hold your phone camera close to the door mesh and you can see the grid. Roughly two millimetres, against a wave twelve centimetres long. That ratio is the whole trick. Next time you close the door, listen for the latch — that lip is the part that actually seals the cage.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Mesh on Your Microwave Door Is Not a Screen
+
+The oven runs at 2.45 GHz — a wave about 12 cm long. The holes in that metal sheet are about 2 mm. A wave cannot pass a gap that much smaller than itself, so it stops. Light is a wave too, but at 500 nanometres, so it goes straight through and you can see your food.
+
+#hiddendesign #physics #engineering #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The mesh on your microwave door is a Faraday cage. 12 cm wave, 2 mm holes, and light at 500 nanometres walks right through. #physics #hiddendesign #learnontiktok
+```
+
+---
+
+## Episode 11: The Loose Hook on Your Tape Measure
+
+- **File video**: `11_tape_hook/11_tape_hook.mp4` (1080x1920, 30 fps, ±40 detik)
+- **Cover**: `11_tape_hook/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Loose Hook on Your Tape Measure Is Not Broken
+```
+- **Description**:
+```text
+That hook on the end of a tape measure is supposed to move, about a millimetre. It is not a loose rivet. The rivets sit in slots cut longer than they are wide, so the whole hook floats on the blade. Pull the tape across the end of a board and the hook is dragged out; a gap opens behind it. Push the tape into an inside corner and the hook slides back until it sits flush. The travel is the same as the thickness of the hook, so the reading always starts from the surface you are measuring against: from the inside face of the hook when you measure inside, from the outside face when you measure over an edge. Tighten that play, or bend the hook, and the two readings stop agreeing by more than a millimetre — which is why a dropped tape should be re-checked before you trust it.
+```
+
+#hiddendesign #engineering #tools #measurement #shorts
+```
+- **Tags**:
+```text
+tape measure hook, why tape measure hook is loose, tape measure accuracy, hidden design, tool tips, engineering explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Quick test: hook the tape on a known 100 mm block, then push the same tape into an inside corner that should read 100 mm. If the two numbers differ by more than a millimetre, the hook is bent.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Loose Hook on Your Tape Measure Is Not Broken
+
+The rivets sit in slots, not tight holes. That millimetre of play is exactly the thickness of the hook, so the tape reads true whether you hook it over an edge or push it into a corner.
+
+#hiddendesign #engineering #tools #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Your tape measure hook is meant to be loose. That 1 mm of play is the hook's own thickness. #tools #engineering #hiddendesign #learnontiktok
+```
+
+---
+
+## Episode 12: The Dotted Band on Your Windscreen
+
+- **File video**: `12_windscreen_frit/12_windscreen_frit.mp4` (1080x1920, 30 fps, ±40 detik)
+- **Cover**: `12_windscreen_frit/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Dotted Band on Your Windscreen Is Not Decoration
+```
+- **Description**:
+```text
+That black band around the edge of your windscreen is ceramic frit, printed onto the glass as a paste and fired in before the glass is bent. The solid part covers the urethane bead that glues the screen to the car body, so you never see the bond. It also blocks sunlight, because ultraviolet light breaks urethane down; the ceramic takes the hit instead of the glue underneath. The dots are not styling either. They fade the band out instead of ending it in a hard line, and that gentle gradient spreads heat during bending so the glass cools evenly instead of warping. On many cars the radio antenna is printed in the same ceramic, up in the top band where the signal is clear of the roof.
+```
+
+#hiddendesign #engineering #cars #glass #shorts
+```
+- **Tags**:
+```text
+windscreen frit, why windscreen has black dots, frit band, car glass explained, hidden design, engineering explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Look at the top edge of a windscreen from inside the car. The thin dark line running along the band on many models is the printed radio antenna, not a crack.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Dotted Band on Your Windscreen Is Not Decoration
+
+Ceramic frit hides the glue, blocks the UV that destroys it, and on many cars, carries the radio antenna.
+
+#hiddendesign #engineering #cars #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The black dots on your windscreen are baked into the glass. They hide the glue and block UV. #cars #engineering #hiddendesign #learnontiktok
+```
+
+---

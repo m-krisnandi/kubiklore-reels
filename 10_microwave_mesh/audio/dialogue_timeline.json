@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 41.79,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "That metal mesh on your microwave door is not a screen. It is a shield.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 4.32,
+      "endSec": 4.32
+    },
+    {
+      "id": "line_02_cage",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It is the same trick as a cage of metal wrapped around a radio.",
+      "wavFile": "line_02_cage.wav",
+      "startSec": 4.48,
+      "durationSec": 3.408,
+      "endSec": 7.888
+    },
+    {
+      "id": "line_03_wave",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Microwaves run at 2.45 gigahertz. That is a wave about 12 centimetres long.",
+      "wavFile": "line_03_wave.wav",
+      "startSec": 8.028,
+      "durationSec": 5.736,
+      "endSec": 13.764
+    },
+    {
+      "id": "line_04_holes",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "The holes in that mesh are about two millimetres. Far, far smaller.",
+      "wavFile": "line_04_holes.wav",
+      "startSec": 13.924,
+      "durationSec": 4.32,
+      "endSec": 18.244
+    },
+    {
+      "id": "line_05_stops",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "A wave cannot squeeze through a gap much smaller than itself. It stops.",
+      "wavFile": "line_05_stops.wav",
+      "startSec": 18.384,
+      "durationSec": 4.512,
+      "endSec": 22.896
+    },
+    {
+      "id": "line_06_reflect",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "So where does it go? The metal's electrons slosh and throw it back out.",
+      "wavFile": "line_06_reflect.wav",
+      "startSec": 23.056,
+      "durationSec": 4.176,
+      "endSec": 27.232
+    },
+    {
+      "id": "line_07_light",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "Light is a wave too, about 500 nanometres. It walks straight through.",
+      "wavFile": "line_07_light.wav",
+      "startSec": 27.372,
+      "durationSec": 4.464,
+      "endSec": 31.836
+    },
+    {
+      "id": "line_08_seam",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "One gap matters: the door edge. A long thin slot would leak, so it is sealed.",
+      "wavFile": "line_08_seam.wav",
+      "startSec": 31.996,
+      "durationSec": 5.064,
+      "endSec": 37.06
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "Same metal, two different waves. One gets in. One bounces off.",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 37.2,
+      "durationSec": 4.392,
+      "endSec": 41.592
+    }
+  ]
+}

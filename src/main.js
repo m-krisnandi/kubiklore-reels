@@ -408,6 +408,14 @@ if (ep === '02') {
   import('./ep07/main.js');
 } else if (ep === '08') {
   import('./ep08/main.js');
+} else if (ep === '09') {
+  import('./ep09/main.js');
+} else if (ep === '10') {
+  import('./ep10/main.js');
+} else if (ep === '11') {
+  import('./ep11/main.js');
+} else if (ep === '12') {
+  import('./ep12/main.js');
 } else {
   boot();
 }

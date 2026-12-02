@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 40.59,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "Those two little holes in a plug pin. Almost everyone is wrong about them.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 4.32,
+      "endSec": 4.32
+    },
+    {
+      "id": "line_02_myth",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "The story goes that a pin in the socket clicks into the hole and holds the plug.",
+      "wavFile": "line_02_myth.wav",
+      "startSec": 4.48,
+      "durationSec": 4.128,
+      "endSec": 8.608
+    },
+    {
+      "id": "line_03_patent",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "That was true once. The 1913 plug patent had notches, and sockets gripped them.",
+      "wavFile": "line_03_patent.wav",
+      "startSec": 8.748,
+      "durationSec": 5.328,
+      "endSec": 14.076
+    },
+    {
+      "id": "line_04_dropped",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Then sockets stopped bothering. The notches became holes. The holes stayed.",
+      "wavFile": "line_04_dropped.wav",
+      "startSec": 14.236,
+      "durationSec": 4.752,
+      "endSec": 18.988
+    },
+    {
+      "id": "line_05_stamped",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Today the hole is a factory tool. The brass blades are stamped flat from a coil.",
+      "wavFile": "line_05_stamped.wav",
+      "startSec": 19.128,
+      "durationSec": 4.824,
+      "endSec": 23.952
+    },
+    {
+      "id": "line_06_mould",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Steel pins through the holes hold the blades straight while the plastic sets.",
+      "wavFile": "line_06_mould.wav",
+      "startSec": 24.112,
+      "durationSec": 3.888,
+      "endSec": 28.0
+    },
+    {
+      "id": "line_07_skew",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Without that anchor, the pressure would skew them out of line.",
+      "wavFile": "line_07_skew.wav",
+      "startSec": 28.14,
+      "durationSec": 3.24,
+      "endSec": 31.38
+    },
+    {
+      "id": "line_08_bind",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "A skewed pin binds in the socket. So the hole is a jig that never left the part.",
+      "wavFile": "line_08_bind.wav",
+      "startSec": 31.54,
+      "durationSec": 4.872,
+      "endSec": 36.412
+    },
+    {
+      "id": "line_09_cta",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Two holes. Not a lock. A scar from how it was made.",
+      "wavFile": "line_09_cta.wav",
+      "startSec": 36.552,
+      "durationSec": 3.84,
+      "endSec": 40.392
+    }
+  ]
+}
