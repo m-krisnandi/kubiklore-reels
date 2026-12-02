@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 39.96,
+  "lines": [
+    {
+      "id": "line_01_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "That loose hook on your tape measure is not a defect. It is the calibration.",
+      "wavFile": "line_01_hook.wav",
+      "startSec": 0.0,
+      "durationSec": 4.56,
+      "endSec": 4.56
+    },
+    {
+      "id": "line_02_slide",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Push it, and it slides about a millimetre. That movement is the whole trick.",
+      "wavFile": "line_02_slide.wav",
+      "startSec": 4.72,
+      "durationSec": 4.44,
+      "endSec": 9.16
+    },
+    {
+      "id": "line_03_rivets",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "The rivets sit in slots, not tight holes. So the hook floats on the blade.",
+      "wavFile": "line_03_rivets.wav",
+      "startSec": 9.3,
+      "durationSec": 4.464,
+      "endSec": 13.764
+    },
+    {
+      "id": "line_04_outside",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Measure outside a board and the hook is pulled out. A gap opens behind it.",
+      "wavFile": "line_04_outside.wav",
+      "startSec": 13.924,
+      "durationSec": 4.632,
+      "endSec": 18.556
+    },
+    {
+      "id": "line_05_thickness",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "That gap is exactly the thickness of the hook itself. Nothing more.",
+      "wavFile": "line_05_thickness.wav",
+      "startSec": 18.696,
+      "durationSec": 4.224,
+      "endSec": 22.92
+    },
+    {
+      "id": "line_06_inside",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Measure inside a corner and the hook slides back, flush with the blade.",
+      "wavFile": "line_06_inside.wav",
+      "startSec": 23.08,
+      "durationSec": 4.224,
+      "endSec": 27.304
+    },
+    {
+      "id": "line_07_zero",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "Pushed, the tape starts at the hook face. Pulled, it starts at the far side.",
+      "wavFile": "line_07_zero.wav",
+      "startSec": 27.464,
+      "durationSec": 4.344,
+      "endSec": 31.808
+    },
+    {
+      "id": "line_08_cancel",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Both land on the same zero. The slack cancels its own thickness.",
+      "wavFile": "line_08_cancel.wav",
+      "startSec": 31.948,
+      "durationSec": 4.248,
+      "endSec": 36.196
+    },
+    {
+      "id": "line_09_break",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "Bend the hook, or clamp it tight, and your two readings stop agreeing.",
+      "wavFile": "line_09_break.wav",
+      "startSec": 36.356,
+      "durationSec": 3.408,
+      "endSec": 39.764
+    }
+  ]
+}
