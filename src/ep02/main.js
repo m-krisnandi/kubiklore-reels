@@ -8,6 +8,7 @@ import { samplePhaseA, samplePhaseB, sampleCushionPair } from './traffic_sim.js'
 const TIMELINE_URL = '/02_phantom_traffic_jam/audio/dialogue_timeline.json';
 
 async function bootEp02() {
+  document.body.classList.add('ep02');
   const res = await fetch(TIMELINE_URL);
   const timeline = await res.json();
   const totalDuration = timeline.totalDurationSec || 32.98;

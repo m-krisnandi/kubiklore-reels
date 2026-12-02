@@ -61,6 +61,7 @@ function makeOverlay() {
 }
 
 async function bootEp06() {
+  document.body.classList.add('ep06');
   const res = await fetch(TIMELINE_URL);
   const timeline = await res.json();
   const lines = timeline.lines;

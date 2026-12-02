@@ -7,6 +7,7 @@ import { sampleActorPath, applyBlockyPose, lerp, smoothstep } from './locomotion
 const TIMELINE_URL = '/01_milk_corner_trap/audio/dialogue_timeline.json';
 
 async function boot() {
+  document.body.classList.add('ep01');
   const res = await fetch(TIMELINE_URL);
   const timeline = await res.json();
   const totalDuration = timeline.totalDurationSec || 50.12;

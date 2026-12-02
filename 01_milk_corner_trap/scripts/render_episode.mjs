@@ -49,13 +49,15 @@ async function run() {
   let browser;
   try {
     browser = await chromium.launch({
-      executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
       headless: true,
       args: [
         '--use-gl=angle',
-        '--use-angle=metal',
+        '--use-angle=swiftshader',
+        '--enable-unsafe-swiftshader',
         '--enable-webgl',
         '--ignore-gpu-blocklist',
+        '--disable-dev-shm-usage',
+        '--no-sandbox',
       ],
     });
     const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1 });

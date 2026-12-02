@@ -213,6 +213,24 @@
         text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
         display: none;
       }
+
+      /* Longest narration lines in eps 01/02/05/06 need a tighter caption
+         so every line wraps to two rows inside the Shorts safe zone. */
+      body.ep01 #caption-box,
+      body.ep02 #caption-box,
+      body.ep05 #caption-box,
+      body.ep06 #caption-box {
+        width: 93%;
+        font-size: clamp(17px, 3.0vw, 38px);
+        line-height: 1.26;
+        padding: 10px 16px;
+      }
+
+      /* One ep01 line runs longer than the rest. */
+      body.ep01 #caption-box {
+        width: 96%;
+        font-size: clamp(16px, 2.8vw, 36px);
+      }
       #caption-box.visible {
         display: block;
       }
