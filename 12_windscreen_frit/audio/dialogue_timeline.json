@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 39.32,
+  "lines": [
+    {
+      "id": "line_01_band",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "The black dotted band around your windscreen is not there to look good.",
+      "wavFile": "line_01_band.wav",
+      "startSec": 0.0,
+      "durationSec": 3.72,
+      "endSec": 3.72
+    },
+    {
+      "id": "line_02_baked",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It is a ceramic paste, printed on the glass and baked in before the glass is bent.",
+      "wavFile": "line_02_baked.wav",
+      "startSec": 3.88,
+      "durationSec": 4.752,
+      "endSec": 8.632
+    },
+    {
+      "id": "line_03_glue",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "The solid part hides the bead of glue that holds the glass to the car.",
+      "wavFile": "line_03_glue.wav",
+      "startSec": 8.772,
+      "durationSec": 3.72,
+      "endSec": 12.492
+    },
+    {
+      "id": "line_04_uv",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "It also blocks sunlight, because the glue dies in ultraviolet light.",
+      "wavFile": "line_04_uv.wav",
+      "startSec": 12.652,
+      "durationSec": 3.768,
+      "endSec": 16.42
+    },
+    {
+      "id": "line_05_hit",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "The sun hits the ceramic first, and the bond underneath is spared.",
+      "wavFile": "line_05_hit.wav",
+      "startSec": 16.56,
+      "durationSec": 4.128,
+      "endSec": 20.688
+    },
+    {
+      "id": "line_06_dots",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "The dots are a fade, so the band never ends in a hard line.",
+      "wavFile": "line_06_dots.wav",
+      "startSec": 20.848,
+      "durationSec": 3.48,
+      "endSec": 24.328
+    },
+    {
+      "id": "line_07_heat",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "That fade also spreads the heat when the glass is bent, so it cools evenly.",
+      "wavFile": "line_07_heat.wav",
+      "startSec": 24.468,
+      "durationSec": 4.248,
+      "endSec": 28.716
+    },
+    {
+      "id": "line_08_aerial",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "On many cars the radio antenna is printed in the same ceramic, up in that band.",
+      "wavFile": "line_08_aerial.wav",
+      "startSec": 28.876,
+      "durationSec": 4.488,
+      "endSec": 33.364
+    },
+    {
+      "id": "line_09_three",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "One band, three jobs: hide the glue, block the sun, carry the signal.",
+      "wavFile": "line_09_three.wav",
+      "startSec": 33.504,
+      "durationSec": 5.616,
+      "endSec": 39.12
+    }
+  ]
+}
