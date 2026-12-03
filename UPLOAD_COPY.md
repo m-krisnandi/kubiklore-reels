@@ -560,3 +560,48 @@ The black dots on your windscreen are baked into the glass. They hide the glue a
 ```
 
 ---
+
+## Episode 13: The Tiny Arrow on Your Tyre
+
+- **File video**: `13_tyre_wear_arrow/13_tyre_wear_arrow.mp4` (1080x1920, 30 fps, ±36 detik)
+- **Cover**: `13_tyre_wear_arrow/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Tiny Arrow on Your Tyre Is Not a Logo
+```
+- **Description**:
+```text
+That small triangle moulded into the sidewall of your tyre is a tread wear indicator, and it points at a narrow bar hidden down in the groove. The bar is cast in the same mould as the tread, so it wears with the rubber and climbs upward as the groove gets shallower. It sits 1.6 millimetres above the bottom of the groove, which is the legal minimum tread depth in most countries. When the tread surface finally comes level with the bar, the tyre is done and it is time to replace it. The bar is set low inside the groove on purpose, so the road surface cannot shave it off before the tread is actually worn. There are four of them around the tyre, so if you can find one, you can check the whole thing.
+```
+
+#hiddendesign #engineering #cars #tyres #shorts
+```
+- **Tags**:
+```text
+tyre wear indicator, tread wear bar, tyre arrow meaning, tyre tread depth, car maintenance, hidden design, engineering explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Run your thumb across the groove at each arrow. If the rubber and the bar feel level, the tyre is at 1.6 mm and needs replacing, not next month.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Tiny Arrow on Your Tyre Is Not a Logo
+
+It points at a 1.6 mm bar moulded into the groove. When the tread comes level with that bar, the tyre is finished.
+
+#hiddendesign #engineering #cars #reels
+```
+
+### TikTok
+- **Description**:
+```text
+That arrow on your tyre points at a hidden wear bar. When the tread reaches it, replace the tyre. #cars #engineering #hiddendesign #learnontiktok
+```
+
+---

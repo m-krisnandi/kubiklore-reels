@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 36.22,
+  "lines": [
+    {
+      "id": "line_01_arrow",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "There is a small arrow moulded into the side of your tyre.",
+      "wavFile": "line_01_arrow.wav",
+      "startSec": 0.0,
+      "durationSec": 3.264,
+      "endSec": 3.264
+    },
+    {
+      "id": "line_02_points",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It is not a logo. It points at a narrow bar hidden in the tread.",
+      "wavFile": "line_02_points.wav",
+      "startSec": 3.424,
+      "durationSec": 4.08,
+      "endSec": 7.504
+    },
+    {
+      "id": "line_03_mould",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "That bar is cast into the same mould as the tread, so it is rubber too.",
+      "wavFile": "line_03_mould.wav",
+      "startSec": 7.644,
+      "durationSec": 3.912,
+      "endSec": 11.556
+    },
+    {
+      "id": "line_04_height",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "It stands one point six millimetres above the bottom of the groove.",
+      "wavFile": "line_04_height.wav",
+      "startSec": 11.716,
+      "durationSec": 3.792,
+      "endSec": 15.508
+    },
+    {
+      "id": "line_05_legal",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "That is the legal minimum tread depth, so the bar is the end of the tyre.",
+      "wavFile": "line_05_legal.wav",
+      "startSec": 15.648,
+      "durationSec": 3.864,
+      "endSec": 19.512
+    },
+    {
+      "id": "line_06_wear",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "As the rubber wears, the groove gets shallower and the bar climbs upward.",
+      "wavFile": "line_06_wear.wav",
+      "startSec": 19.672,
+      "durationSec": 3.936,
+      "endSec": 23.608
+    },
+    {
+      "id": "line_07_flush",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "When the tread is level with the bar, it is done. Replace it.",
+      "wavFile": "line_07_flush.wav",
+      "startSec": 23.748,
+      "durationSec": 3.648,
+      "endSec": 27.396
+    },
+    {
+      "id": "line_08_sunk",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "It sits down inside the groove on purpose, where the road cannot rub it off.",
+      "wavFile": "line_08_sunk.wav",
+      "startSec": 27.556,
+      "durationSec": 4.32,
+      "endSec": 31.876
+    },
+    {
+      "id": "line_09_four",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "Four arrows, four bars. Find one, and you have checked the whole tyre.",
+      "wavFile": "line_09_four.wav",
+      "startSec": 32.016,
+      "durationSec": 4.104,
+      "endSec": 36.12
+    }
+  ]
+}
