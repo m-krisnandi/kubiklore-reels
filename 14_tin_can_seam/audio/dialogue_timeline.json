@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 31.28,
+  "lines": [
+    {
+      "id": "line_01_folded",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "The rim of a tin can is not welded. It is folded.",
+      "wavFile": "line_01_folded.wav",
+      "startSec": 0.0,
+      "durationSec": 3.528,
+      "endSec": 3.528
+    },
+    {
+      "id": "line_02_hook",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "The lid is rolled into a hook that points down.",
+      "wavFile": "line_02_hook.wav",
+      "startSec": 3.688,
+      "durationSec": 2.712,
+      "endSec": 6.4
+    },
+    {
+      "id": "line_03_cup",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "The can's edge is flared into a cup that points up.",
+      "wavFile": "line_03_cup.wav",
+      "startSec": 6.54,
+      "durationSec": 3.024,
+      "endSec": 9.564
+    },
+    {
+      "id": "line_04_rollers",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Two steel rollers press the hooks until they lock into each other.",
+      "wavFile": "line_04_rollers.wav",
+      "startSec": 9.704,
+      "durationSec": 3.528,
+      "endSec": 13.232
+    },
+    {
+      "id": "line_05_compound",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "A bead of sealing compound is trapped inside the fold.",
+      "wavFile": "line_05_compound.wav",
+      "startSec": 13.392,
+      "durationSec": 3.168,
+      "endSec": 16.56
+    },
+    {
+      "id": "line_06_layers",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "The finished seam is five layers of steel, flattened together.",
+      "wavFile": "line_06_layers.wav",
+      "startSec": 16.7,
+      "durationSec": 3.72,
+      "endSec": 20.42
+    },
+    {
+      "id": "line_07_seal",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "The fold is the seal. There is no weld and no glue.",
+      "wavFile": "line_07_seal.wav",
+      "startSec": 20.58,
+      "durationSec": 3.432,
+      "endSec": 24.012
+    },
+    {
+      "id": "line_08_cold",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "It is made cold, so the lining inside the can is never burned.",
+      "wavFile": "line_08_cold.wav",
+      "startSec": 24.152,
+      "durationSec": 3.456,
+      "endSec": 27.608
+    },
+    {
+      "id": "line_09_five",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "Five thicknesses of steel. That is the whole trick.",
+      "wavFile": "line_09_five.wav",
+      "startSec": 27.748,
+      "durationSec": 3.432,
+      "endSec": 31.18
+    }
+  ]
+}

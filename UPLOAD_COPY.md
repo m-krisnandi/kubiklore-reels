@@ -605,3 +605,48 @@ That arrow on your tyre points at a hidden wear bar. When the tread reaches it, 
 ```
 
 ---
+
+## Episode 14: The Seam on a Tin Can
+
+- **File video**: `14_tin_can_seam/14_tin_can_seam.mp4` (1080x1920, 30 fps, ±31 detik)
+- **Cover**: `14_tin_can_seam/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Rim of a Tin Can Is Not Welded. It Is Folded.
+```
+- **Description**:
+```text
+Look at the rim of a food can: there is no weld line and no glue. The lid is rolled into a hook that points down, the body flares up into a cup, and two steel rollers press the two shapes until they lock around each other. A bead of sealing compound is trapped inside the fold. The finished seam is five layers of steel flattened together, which is why it holds a pressurised can without a single weld. It is done cold, so the food-safe lining on the inside never gets burned.
+```
+
+#hiddendesign #engineering #howitsmade #shorts
+```
+- **Tags**:
+```text
+tin can, can seam, folded seam, double seam, how cans are made, canning, food packaging, hidden design, engineering explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Run a fingernail along the top rim. That lip is two hooks pressed into each other, five steel layers thick.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Rim of a Tin Can Is Not Welded. It Is Folded.
+
+Lid hook, body cup, two rollers. Five layers of steel and a bead of sealant do the rest.
+
+#hiddendesign #engineering #howitsmade #reels
+```
+
+### TikTok
+- **Description**:
+```text
+A tin can has no weld on its rim. It is folded steel, five layers thick. #howitsmade #engineering #hiddendesign #learnontiktok
+```
+
+---
