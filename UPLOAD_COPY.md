@@ -650,3 +650,48 @@ A tin can has no weld on its rim. It is folded steel, five layers thick. #howits
 ```
 
 ---
+
+## Episode 15: The Hole in Your Pen Cap
+
+- **File video**: `15_pen_cap_hole/15_pen_cap_hole.mp4` (1080x1920, 30 fps, ±31 detik)
+- **Cover**: `15_pen_cap_hole/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Hole in Your Pen Cap Is Not for the Ink
+```
+- **Description**:
+```text
+That little hole in the top of a pen cap has nothing to do with ink. It is a vent, required by ISO 11540: if a small cap is inhaled and lodges in the airway, the hole lets air keep moving through it, buying time until help arrives. The rule allows two designs - a cap that passes at least 8 litres of air a minute at a pressure drop of 1.33 kPa, or a cap too big to pass a 16 mm ring gauge. A single hole about 2 mm across is enough. It also stops the cap acting like a vacuum, so pulling it off does not drag ink out of the feed.
+```
+
+#hiddendesign #engineering #everydayobjects #shorts
+```
+- **Tags**:
+```text
+pen cap hole, pen cap vent, why does a pen cap have a hole, ISO 11540, choking hazard, hidden design, everyday objects, engineering explained, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Not a design accident: 8 litres a minute, or too big to swallow. Those are the only two options in the standard.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The Hole in Your Pen Cap Is Not for the Ink.
+
+It is a vent: 8 litres of air a minute, through a hole about 2 mm across.
+
+#hiddendesign #engineering #everydayobjects #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The hole in your pen cap is a safety vent, not an ink feature. #hiddendesign #engineering #learnontiktok #everydayobjects
+```
+
+---

@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 31.26,
+  "lines": [
+    {
+      "id": "line_01_hole",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "There is a hole in the top of your pen cap.",
+      "wavFile": "line_01_hole.wav",
+      "startSec": 0.0,
+      "durationSec": 2.472,
+      "endSec": 2.472
+    },
+    {
+      "id": "line_02_notink",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "It is not for the ink. It is there to save a life.",
+      "wavFile": "line_02_notink.wav",
+      "startSec": 2.632,
+      "durationSec": 3.384,
+      "endSec": 6.016
+    },
+    {
+      "id": "line_03_airway",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "If a child swallows the cap, that hole keeps air moving.",
+      "wavFile": "line_03_airway.wav",
+      "startSec": 6.156,
+      "durationSec": 3.096,
+      "endSec": 9.252
+    },
+    {
+      "id": "line_04_solid",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "A solid cap can plug the windpipe and seal it completely.",
+      "wavFile": "line_04_solid.wav",
+      "startSec": 9.392,
+      "durationSec": 3.312,
+      "endSec": 12.704
+    },
+    {
+      "id": "line_05_standard",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "So the standard says: every small cap must pass air.",
+      "wavFile": "line_05_standard.wav",
+      "startSec": 12.864,
+      "durationSec": 3.6,
+      "endSec": 16.464
+    },
+    {
+      "id": "line_06_eight",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Eight litres a minute, through a hole about two millimetres wide.",
+      "wavFile": "line_06_eight.wav",
+      "startSec": 16.604,
+      "durationSec": 3.816,
+      "endSec": 20.42
+    },
+    {
+      "id": "line_07_vacuum",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "It also stops the cap acting like a vacuum, pulling ink out.",
+      "wavFile": "line_07_vacuum.wav",
+      "startSec": 20.58,
+      "durationSec": 3.6,
+      "endSec": 24.18
+    },
+    {
+      "id": "line_08_big",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Caps too big to swallow do not need the hole at all.",
+      "wavFile": "line_08_big.wav",
+      "startSec": 24.32,
+      "durationSec": 2.88,
+      "endSec": 27.2
+    },
+    {
+      "id": "line_09_air",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "One tiny hole. A whole airway. That is the whole trick.",
+      "wavFile": "line_09_air.wav",
+      "startSec": 27.34,
+      "durationSec": 3.816,
+      "endSec": 31.156
+    }
+  ]
+}
