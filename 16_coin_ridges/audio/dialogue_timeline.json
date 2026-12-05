@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 32.96,
+  "lines": [
+    {
+      "id": "line_01_edge",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "Look at the edge of a coin. Those ridges are not decoration.",
+      "wavFile": "line_01_edge.wav",
+      "startSec": 0.0,
+      "durationSec": 3.816,
+      "endSec": 3.816
+    },
+    {
+      "id": "line_02_weight",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "A coin used to be worth exactly its weight in silver.",
+      "wavFile": "line_02_weight.wav",
+      "startSec": 3.976,
+      "durationSec": 3.24,
+      "endSec": 7.216
+    },
+    {
+      "id": "line_03_shave",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "So people shaved slivers off the rim and sold the metal.",
+      "wavFile": "line_03_shave.wav",
+      "startSec": 7.356,
+      "durationSec": 3.144,
+      "endSec": 10.5
+    },
+    {
+      "id": "line_04_plain",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "On a plain edge, a clipped coin looked perfectly normal.",
+      "wavFile": "line_04_plain.wav",
+      "startSec": 10.64,
+      "durationSec": 3.192,
+      "endSec": 13.832
+    },
+    {
+      "id": "line_05_fix",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "A ridged edge ended that. One cut, and the damage shows.",
+      "wavFile": "line_05_fix.wav",
+      "startSec": 13.992,
+      "durationSec": 3.672,
+      "endSec": 17.664
+    },
+    {
+      "id": "line_06_newton",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "In sixteen ninety-six, Isaac Newton ran the Royal Mint's great recoinage.",
+      "wavFile": "line_06_newton.wav",
+      "startSec": 17.804,
+      "durationSec": 4.512,
+      "endSec": 22.316
+    },
+    {
+      "id": "line_07_collar",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "New presses squeezed the ridges in with a steel collar.",
+      "wavFile": "line_07_collar.wav",
+      "startSec": 22.456,
+      "durationSec": 3.336,
+      "endSec": 25.792
+    },
+    {
+      "id": "line_08_touch",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Today they help machines grip, and fingers read the coin.",
+      "wavFile": "line_08_touch.wav",
+      "startSec": 25.952,
+      "durationSec": 3.216,
+      "endSec": 29.168
+    },
+    {
+      "id": "line_09_motto",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "An ornament and a safeguard. That is what the edge is.",
+      "wavFile": "line_09_motto.wav",
+      "startSec": 29.308,
+      "durationSec": 3.552,
+      "endSec": 32.86
+    }
+  ]
+}

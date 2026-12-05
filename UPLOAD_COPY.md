@@ -695,3 +695,47 @@ The hole in your pen cap is a safety vent, not an ink feature. #hiddendesign #en
 ```
 
 ---
+
+## Episode 16: The Ridges on a Coin
+
+- **File video**: `16_coin_ridges/16_coin_ridges.mp4` (1080x1920, 30 fps, ±33 detik)
+- **Cover**: `16_coin_ridges/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Ridges on a Coin Are Not Decoration
+```
+- **Description**:
+```text
+Those ridges on the edge of a coin were put there to catch a thief. Coins used to be worth their weight in silver, so people shaved slivers off the rim and sold the metal - and on a plain edge nothing showed. A milled edge broke the scam: one cut crosses the ridges and the coin is caught. In 1696 Isaac Newton ran the Royal Mint through England's Great Recoinage, and the new presses struck the reeds with a grooved steel collar - the "third die" - instead of cutting them afterwards. Today the same reeds give vending machines grip and let blind shoppers tell a dime (118 ridges) from a penny (smooth) by touch. Latin motto on British edges: decus et tutamen - an ornament and a safeguard.
+
+#hiddendesign #engineering #everydayobjects #coins #shorts
+```
+- **Tags**:
+```text
+coin ridges, reeded edge, milled edge, why do coins have ridges, coin clipping, Isaac Newton Royal Mint, great recoinage 1696, decus et tutamen, hidden design, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Dime: 118 ridges. Quarter: 119. Half dollar: 150. Penny and nickel: none - and that is how your fingers tell them apart.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The ridges on a coin are not decoration.
+
+Shave a silver coin and a plain edge hides it. Cut across a ridged edge and the coin is caught. They have been doing that job since 1696.
+
+#hiddendesign #engineering #everydayobjects #coins #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Coin edges are anti-theft devices. Shave the rim and the ridges give you away. #hiddendesign #engineering #learnontiktok #coins
+```
+
+---
