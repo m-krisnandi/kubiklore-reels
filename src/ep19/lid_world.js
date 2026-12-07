@@ -288,10 +288,10 @@ function diagramTexture(mode) {
     label('Traveler lid', 450, 514, DIM, 30);
 
     g.fillStyle = DIM;
-    g.font = `italic 600 27px ${FONT}`;
+    g.font = `600 27px ${FONT}`;
     g.textAlign = 'center';
-    g.fillText('"a vent hole ... to enable air to flow', 450, 600, 780);
-    g.fillText('into the cup as the user drinks"', 450, 640, 780);
+    g.fillText('patented lid: drinking opening,', 450, 600, 780);
+    g.fillText('plus a vent hole for air as you drink', 450, 640, 780);
 
     label('The vent became part of the mould.', 450, 860, INK, 30);
     label('Every lid after it copied the idea.', 450, 960, ACCENT, 34);
