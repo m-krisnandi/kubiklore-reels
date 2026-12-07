@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 34.03,
+  "lines": [
+    {
+      "id": "line_01_teeth",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "The teeth on a postage stamp are not cut. They are punched.",
+      "wavFile": "line_01_teeth.wav",
+      "startSec": 0.0,
+      "durationSec": 3.6,
+      "endSec": 3.6
+    },
+    {
+      "id": "line_02_before",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Before eighteen fifty four, stamps came on one solid sheet.",
+      "wavFile": "line_02_before.wav",
+      "startSec": 3.76,
+      "durationSec": 3.864,
+      "endSec": 7.624
+    },
+    {
+      "id": "line_03_sheet",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "A clerk cut them with scissors, about fifteen minutes a sheet.",
+      "wavFile": "line_03_sheet.wav",
+      "startSec": 7.744,
+      "durationSec": 3.24,
+      "endSec": 10.984
+    },
+    {
+      "id": "line_04_falloff",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "A hand cut edge was smooth, and stamps peeled off in the post.",
+      "wavFile": "line_04_falloff.wav",
+      "startSec": 11.104,
+      "durationSec": 3.84,
+      "endSec": 14.944
+    },
+    {
+      "id": "line_05_wheel",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Henry Archer tried a cutting wheel first. It scored the desk.",
+      "wavFile": "line_05_wheel.wav",
+      "startSec": 15.064,
+      "durationSec": 3.888,
+      "endSec": 18.952
+    },
+    {
+      "id": "line_06_pins",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "So he punched instead: sixteen pins across two centimetres.",
+      "wavFile": "line_06_pins.wav",
+      "startSec": 19.072,
+      "durationSec": 4.032,
+      "endSec": 23.104
+    },
+    {
+      "id": "line_07_gauge",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "Those pins set the gauge, the spacing every stamp still carries.",
+      "wavFile": "line_07_gauge.wav",
+      "startSec": 23.224,
+      "durationSec": 3.6,
+      "endSec": 26.824
+    },
+    {
+      "id": "line_08_adopted",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "In eighteen fifty four the Post Office made the holes official.",
+      "wavFile": "line_08_adopted.wav",
+      "startSec": 26.944,
+      "durationSec": 3.384,
+      "endSec": 30.328
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "So every stamp edge is a tear line, made by a pin.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 30.448,
+      "durationSec": 3.48,
+      "endSec": 33.928
+    }
+  ]
+}

@@ -946,3 +946,44 @@ The tab is a lever on a rivet, and the score line decides where it tears. #hidde
 ```
 
 ---
+## Episode 22: The Teeth on a Stamp Are Punched Holes
+
+- **File video**: `22_stamp_perf/22_stamp_perf.mp4` (1080x1920, 30 fps, ±34 detik)
+- **Cover**: `22_stamp_perf/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Teeth on a Stamp Are Punched Holes
+```
+- **Description**:
+```text
+Those ragged edges on a postage stamp are not cut. They are holes punched out of the paper. Before 1854, stamps were printed in big sheets and separated by hand with scissors - a straight cut, and slow work. Henry Archer proposed machine perforation in 1847 and patented it in 1848, and his first attempts used a cutting wheel, which scored the paper instead of removing it. The design that worked punched instead: a comb of pins, sixteen across two centimetres. That spacing became the gauge, the tooth count every stamp still carries. The first officially perforated British stamps went on sale in January 1854. There was a practical reason too: the ragged edge grips the envelope better than a smooth cut, so stamps stayed where they were stuck.
+
+#hiddendesign #stamps #engineering #everydayobjects #shorts
+```
+- **Tags**:
+```text
+stamp perforation, why stamps have holes, postage stamp history, henry archer, perforating machine, stamp collecting, hidden design, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+The perforations are a tear line. The pins do not cut the stamp out - they remove a row of half circles so the paper tears along a fixed path.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+A straight cut edge was smooth, and smooth edges peel. The holes exist so the paper tears where it is meant to, and so the stamp grips the envelope.
+
+#hiddendesign #design #stamps #everydayobjects #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Those edges are punched, not cut - and the pin spacing became the gauge every stamp still uses. #hiddendesign #design #learnontiktok #shorts
+```
+
+---

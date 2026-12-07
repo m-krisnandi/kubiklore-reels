@@ -435,6 +435,8 @@ if (ep === '02') {
   import('./ep20/main.js');
 } else if (ep === '21') {
   import('./ep21/main.js');
+} else if (ep === '22') {
+  import('./ep22/main.js');
 } else {
   boot();
 }
