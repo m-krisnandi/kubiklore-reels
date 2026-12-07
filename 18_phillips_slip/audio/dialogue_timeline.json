@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 32.05,
+  "lines": [
+    {
+      "id": "line_01_cross",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "That cross on a screw head is a torque limit, not a lock.",
+      "wavFile": "line_01_cross.wav",
+      "startSec": 0.0,
+      "durationSec": 3.24,
+      "endSec": 3.24
+    },
+    {
+      "id": "line_02_history",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "The Phillips recess arrived in the nineteen thirties, built for power tools.",
+      "wavFile": "line_02_history.wav",
+      "startSec": 3.4,
+      "durationSec": 4.272,
+      "endSec": 7.672
+    },
+    {
+      "id": "line_03_slot",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "A slotted head has one groove, and two open ends.",
+      "wavFile": "line_03_slot.wav",
+      "startSec": 7.812,
+      "durationSec": 3.36,
+      "endSec": 11.172
+    },
+    {
+      "id": "line_04_four",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Four walls mean the driver cannot slide out sideways.",
+      "wavFile": "line_04_four.wav",
+      "startSec": 11.312,
+      "durationSec": 3.096,
+      "endSec": 14.408
+    },
+    {
+      "id": "line_05_taper",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "And the walls lean inward, pulling the bit to the centre.",
+      "wavFile": "line_05_taper.wav",
+      "startSec": 14.548,
+      "durationSec": 3.12,
+      "endSec": 17.668
+    },
+    {
+      "id": "line_06_camout",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Push harder than that taper allows, and the bit climbs out.",
+      "wavFile": "line_06_camout.wav",
+      "startSec": 17.828,
+      "durationSec": 3.168,
+      "endSec": 20.996
+    },
+    {
+      "id": "line_07_line",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "On a fast assembly line, that slip protected the parts.",
+      "wavFile": "line_07_line.wav",
+      "startSec": 21.136,
+      "durationSec": 3.312,
+      "endSec": 24.448
+    },
+    {
+      "id": "line_08_spread",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Cadillac used it in the mid thirties, and the shape spread worldwide.",
+      "wavFile": "line_08_spread.wav",
+      "startSec": 24.588,
+      "durationSec": 4.008,
+      "endSec": 28.596
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "So when it slips in your hand, it is doing its job.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 28.736,
+      "durationSec": 3.216,
+      "endSec": 31.952
+    }
+  ]
+}

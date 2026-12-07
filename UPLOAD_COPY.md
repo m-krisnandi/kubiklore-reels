@@ -782,3 +782,44 @@ Rear window defroster lines are wires. In a lot of cars they are the radio anten
 ```
 
 ---
+## Episode 18: The Cross on Screw Heads
+
+- **File video**: `18_phillips_slip/18_phillips_slip.mp4` (1080x1920, 30 fps, ±32 detik)
+- **Cover**: `18_phillips_slip/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Cross on a Screw Is a Torque Limit, Not a Lock
+```
+- **Description**:
+```text
+The cross on a screw head is not there to make it grip harder. It is there to make it slip. The Phillips recess came out of the 1930s, when factories were putting power drivers in every worker's hand and slotted screws kept throwing the blade out of the groove. Four walls stop the driver sliding sideways; the walls lean inward so the bit pulls itself to the centre as you push. Push past what that taper can hold and the bit climbs out - cam-out. On a fast assembly line that slip worked as a crude torque limit: it stalled before the driver could strip the thread or crush the panel. Cadillac picked it up in the mid-1930s, and once the Phillips company licensed the shape to screw makers everywhere, it went global. So the next time your screwdriver spins out of a screw, it is not worn out. It is working as designed.
+
+#hiddendesign #engineering #tools #screws #shorts
+```
+- **Tags**:
+```text
+phillips screw, why do screws slip, cam out, screwdriver slipping, phillips head history, hidden design, screw recess, tools explained, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Quick tell: a Pozidriv looks almost identical but has four extra thin lines between the arms. Use a Pozidriv driver on a Phillips screw, or the reverse, and cam-out gets much worse.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The cross on a screw is designed to give up. Cam-out is not damage - it is the built-in torque limit that saved car panels on 1930s assembly lines.
+
+#hiddendesign #engineering #tools #screws #reels
+```
+
+### TikTok
+- **Description**:
+```text
+That cross is a torque limit, not a lock. The slip is the feature. #hiddendesign #engineering #learnontiktok #tools
+```
+
+---
