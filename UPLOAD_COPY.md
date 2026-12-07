@@ -864,3 +864,44 @@ The tiny hole is an air intake. Cover it and your coffee glugs. #hiddendesign #c
 ```
 
 ---
+## Episode 20: The Seam on a Tennis Ball
+
+- **File video**: `20_tennis_seam/20_tennis_seam.mp4` (1080x1920, 30 fps, ±33 detik)
+- **Cover**: `20_tennis_seam/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Seam on a Tennis Ball Is Not a Seam
+```
+- **Description**:
+```text
+That curved line on a tennis ball is not moulded into the rubber. Under the fuzz is a hollow rubber core, made from two half-shells sealed together with air inside at around twelve pounds per square inch. Rubber slowly leaks that gas, which is why new balls come in pressurised cans and why an opened can goes soft. The cover is two dog-bone shaped felt panels, laid over the core at right angles. Their edges meet along that curve, and that join is the seam you see. The edges are bonded under heat and pressure, then a steam bath fluffs the nap so the ridge disappears. So the seam is not a weak point. It is the glue line.
+
+#hiddendesign #tennis #engineering #everydayobjects #shorts
+```
+- **Tags**:
+```text
+tennis ball, why tennis balls have seams, tennis ball construction, pressurised can, how tennis balls are made, hidden design, sports engineering, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+A new ball is pressurised to about 12 psi. Leave a can open for a few weeks and the balls still bounce, just lower - the gas has been working its way out through the rubber.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+Two half-shells, one felt sandwich, and a join you can see from across the court. The tennis ball seam is a glue line.
+
+#hiddendesign #tennis #engineering #everydayobjects #reels
+```
+
+### TikTok
+- **Description**:
+```text
+That seam is where two pieces of felt meet. The rubber core has no seam you can see. #hiddendesign #tennis #learnontiktok #shorts
+```
+
+---

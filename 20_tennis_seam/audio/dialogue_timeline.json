@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 33.19,
+  "lines": [
+    {
+      "id": "line_01_seam",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "The curved seam on a tennis ball is not a seam in the rubber.",
+      "wavFile": "line_01_seam.wav",
+      "startSec": 0.0,
+      "durationSec": 3.504,
+      "endSec": 3.504
+    },
+    {
+      "id": "line_02_shells",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Under the fuzz is a hollow rubber ball, made from two half-shells.",
+      "wavFile": "line_02_shells.wav",
+      "startSec": 3.664,
+      "durationSec": 3.792,
+      "endSec": 7.456
+    },
+    {
+      "id": "line_03_pressure",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "They are sealed with air inside, around twelve pounds per square inch.",
+      "wavFile": "line_03_pressure.wav",
+      "startSec": 7.576,
+      "durationSec": 3.96,
+      "endSec": 11.536
+    },
+    {
+      "id": "line_04_can",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Rubber slowly leaks that air, so new balls ship in pressurised cans.",
+      "wavFile": "line_04_can.wav",
+      "startSec": 11.656,
+      "durationSec": 4.296,
+      "endSec": 15.952
+    },
+    {
+      "id": "line_05_dogbone",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Two dog-bone shaped felt panels are glued over the core.",
+      "wavFile": "line_05_dogbone.wav",
+      "startSec": 16.072,
+      "durationSec": 3.336,
+      "endSec": 19.408
+    },
+    {
+      "id": "line_06_edges",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "Their edges meet along that curve. The seam is the join.",
+      "wavFile": "line_06_edges.wav",
+      "startSec": 19.528,
+      "durationSec": 3.648,
+      "endSec": 23.176
+    },
+    {
+      "id": "line_07_cure",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "Heat and pressure fuse the edges into one skin.",
+      "wavFile": "line_07_cure.wav",
+      "startSec": 23.296,
+      "durationSec": 3.048,
+      "endSec": 26.344
+    },
+    {
+      "id": "line_08_steam",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Then a steam bath fluffs the felt and hides the ridge.",
+      "wavFile": "line_08_steam.wav",
+      "startSec": 26.464,
+      "durationSec": 3.072,
+      "endSec": 29.536
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "So the seam is not a weak point. It is the glue line.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 29.656,
+      "durationSec": 3.432,
+      "endSec": 33.088
+    }
+  ]
+}
