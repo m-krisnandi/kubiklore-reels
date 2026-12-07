@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 31.86,
+  "lines": [
+    {
+      "id": "line_01_glass",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "Look at the lines on a car's rear window. They are not decoration.",
+      "wavFile": "line_01_glass.wav",
+      "startSec": 0.0,
+      "durationSec": 4.008,
+      "endSec": 4.008
+    },
+    {
+      "id": "line_02_wire",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "Each thin line is a wire, baked right into the glass.",
+      "wavFile": "line_02_wire.wav",
+      "startSec": 4.168,
+      "durationSec": 3.528,
+      "endSec": 7.696
+    },
+    {
+      "id": "line_03_current",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Switch on the defroster, and current runs through them.",
+      "wavFile": "line_03_current.wav",
+      "startSec": 7.836,
+      "durationSec": 3.024,
+      "endSec": 10.86
+    },
+    {
+      "id": "line_04_warm",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "They warm the glass, and the frost slides off.",
+      "wavFile": "line_04_warm.wav",
+      "startSec": 11.0,
+      "durationSec": 2.952,
+      "endSec": 13.952
+    },
+    {
+      "id": "line_05_bus",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Two thicker bands at the sides feed power to every line.",
+      "wavFile": "line_05_bus.wav",
+      "startSec": 14.112,
+      "durationSec": 3.216,
+      "endSec": 17.328
+    },
+    {
+      "id": "line_06_antenna",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "In many modern cars, that same grid is the radio antenna.",
+      "wavFile": "line_06_antenna.wav",
+      "startSec": 17.468,
+      "durationSec": 3.408,
+      "endSec": 20.876
+    },
+    {
+      "id": "line_07_split",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "A module at the glass edge splits the heat from the radio signal.",
+      "wavFile": "line_07_split.wav",
+      "startSec": 21.016,
+      "durationSec": 3.768,
+      "endSec": 24.784
+    },
+    {
+      "id": "line_08_break",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "Break one line, and the heat stops where the radio fades.",
+      "wavFile": "line_08_break.wav",
+      "startSec": 24.944,
+      "durationSec": 3.36,
+      "endSec": 28.304
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "A heater and an ear. That is what those lines are.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 28.444,
+      "durationSec": 3.312,
+      "endSec": 31.756
+    }
+  ]
+}

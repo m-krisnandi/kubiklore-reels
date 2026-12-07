@@ -739,3 +739,46 @@ Coin edges are anti-theft devices. Shave the rim and the ridges give you away. #
 ```
 
 ---
+## Episode 17: The Lines on Your Rear Window
+
+- **File video**: `17_rear_window_lines/17_rear_window_lines.mp4` (1080x1920, 30 fps, ±32 detik)
+- **Cover**: `17_rear_window_lines/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Lines on Your Rear Window Are Not Decoration
+```
+- **Description**:
+```text
+Those thin lines on a car's rear window are wires, printed onto the glass in silver paste and fired in until they are part of the pane. Switch on the defroster and 12 volts runs through them: each line is a heating element, and two heavier bus bars down the sides feed them all. Frost clears in stripes along each wire. Then the trick: because a grid of metal across a big pane is also a very good radio antenna, many modern cars use that same defroster grid to receive AM and FM. A module at the glass edge - usually hidden under the top trim - sorts the DC heating current from the radio signal. Which is why one scratched line costs you heat on that stripe and reception everywhere, and why metallic tint film can quietly kill your radio.
+
+#hiddendesign #engineering #everydayobjects #cars #shorts
+```
+- **Tags**:
+```text
+rear window defroster, defogger lines, window antenna, why does my radio cut out, car window grid, hidden design, car engineering, tint film radio, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Defrosting clears in stripes, starting at each wire - that is how you can tell the traces are the heaters. Break one, and only that stripe stays fogged.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+The lines on a car's rear window are wires - and in many cars they are also the radio antenna.
+
+Heat and an ear, sharing one pane of glass.
+
+#hiddendesign #engineering #everydayobjects #cars #reels
+```
+
+### TikTok
+- **Description**:
+```text
+Rear window defroster lines are wires. In a lot of cars they are the radio antenna too. #hiddendesign #engineering #learnontiktok #cars
+```
+
+---
