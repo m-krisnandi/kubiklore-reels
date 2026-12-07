@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 32.71,
+  "lines": [
+    {
+      "id": "line_01_two",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "A takeaway coffee lid has two holes. Only one of them is for drinking.",
+      "wavFile": "line_01_two.wav",
+      "startSec": 0.0,
+      "durationSec": 4.368,
+      "endSec": 4.368
+    },
+    {
+      "id": "line_02_port",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "The tiny one is an air vent, a pressure equalisation port.",
+      "wavFile": "line_02_port.wav",
+      "startSec": 4.508,
+      "durationSec": 3.744,
+      "endSec": 8.252
+    },
+    {
+      "id": "line_03_vacuum",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Your lips seal the big hole, so every sip pulls a vacuum.",
+      "wavFile": "line_03_vacuum.wav",
+      "startSec": 8.372,
+      "durationSec": 3.288,
+      "endSec": 11.66
+    },
+    {
+      "id": "line_04_air",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "Coffee leaves, so air has to take its place.",
+      "wavFile": "line_04_air.wav",
+      "startSec": 11.78,
+      "durationSec": 2.592,
+      "endSec": 14.372
+    },
+    {
+      "id": "line_05_glug",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "With one hole, the air fights past the coffee, and you get glugs.",
+      "wavFile": "line_05_glug.wav",
+      "startSec": 14.492,
+      "durationSec": 3.48,
+      "endSec": 17.972
+    },
+    {
+      "id": "line_06_steam",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "The vent also lets steam out, so the lid does not balloon.",
+      "wavFile": "line_06_steam.wav",
+      "startSec": 18.092,
+      "durationSec": 3.168,
+      "endSec": 21.26
+    },
+    {
+      "id": "line_07_can",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "It is the same trick as punching two holes in a juice can.",
+      "wavFile": "line_07_can.wav",
+      "startSec": 21.38,
+      "durationSec": 3.216,
+      "endSec": 24.596
+    },
+    {
+      "id": "line_08_history",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "In nineteen eighty four, Solo moulded that vent into the Traveler lid.",
+      "wavFile": "line_08_history.wav",
+      "startSec": 24.716,
+      "durationSec": 4.008,
+      "endSec": 28.724
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "So the smallest hole is the reason your coffee pours instead of gulps.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 28.844,
+      "durationSec": 3.768,
+      "endSec": 32.612
+    }
+  ]
+}

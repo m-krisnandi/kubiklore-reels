@@ -823,3 +823,44 @@ That cross is a torque limit, not a lock. The slip is the feature. #hiddendesign
 ```
 
 ---
+## Episode 19: The Hole in Your Coffee Lid
+
+- **File video**: `19_lid_vent/19_lid_vent.mp4` (1080x1920, 30 fps, ±33 detik)
+- **Cover**: `19_lid_vent/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Tiny Hole in Your Coffee Lid Is Not for Sipping
+```
+- **Description**:
+```text
+A takeaway coffee lid has two holes, and only one of them is for drinking. The big one is the sip hole. The tiny one is a vent - an air intake. Once your lips seal the drinking opening, every sip lowers the pressure inside the cup, and something has to replace the liquid you swallow. With no vent, air is forced in through the drink itself, fighting the coffee on the way out, and that stutter is the glug you hear. The vent lets air in while the coffee goes out, so the flow stays smooth, and it also lets steam escape so a hot drink does not push the lid up. Solo moulded that hole into its 1984 Traveler lid, and the patent describes it exactly: a vent hole to let air into the cup as you drink. Same trick as punching two holes in a juice can - one for liquid, one for air.
+
+#hiddendesign #everydayobjects #coffee #engineering #shorts
+```
+- **Tags**:
+```text
+coffee cup lid, why is there a hole in my lid, vent hole, coffee lid physics, solo traveler lid, hidden design, everyday objects, why coffee glugs, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+Cover the small hole with your thumb and drink: the pour turns into glugs within a second. That is the vent doing its job.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+Two holes in your coffee lid: one drinks, one breathes. Seal the small one and the coffee starts to glug - that is a vacuum you can hear.
+
+#hiddendesign #coffee #everydayobjects #engineering #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The tiny hole is an air intake. Cover it and your coffee glugs. #hiddendesign #coffee #learnontiktok #shorts
+```
+
+---
