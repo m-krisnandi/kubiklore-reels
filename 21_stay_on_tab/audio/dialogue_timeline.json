@@ -1,0 +1,104 @@
+{
+  "totalDurationSec": 33.04,
+  "lines": [
+    {
+      "id": "line_01_fixed",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 1,
+      "text": "The tab on a drink can never comes off. That was the invention.",
+      "wavFile": "line_01_fixed.wav",
+      "startSec": 0.0,
+      "durationSec": 3.912,
+      "endSec": 3.912
+    },
+    {
+      "id": "line_02_1975",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 2,
+      "text": "In nineteen seventy five, Daniel Cudzik filed a tab that stayed.",
+      "wavFile": "line_02_1975.wav",
+      "startSec": 4.072,
+      "durationSec": 4.008,
+      "endSec": 8.08
+    },
+    {
+      "id": "line_03_litter",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 3,
+      "text": "Before that, the ring pulled free, and the ring became litter.",
+      "wavFile": "line_03_litter.wav",
+      "startSec": 8.2,
+      "durationSec": 3.552,
+      "endSec": 11.752
+    },
+    {
+      "id": "line_04_patent",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 4,
+      "text": "The patent says it plainly: a hazard to bare feet.",
+      "wavFile": "line_04_patent.wav",
+      "startSec": 11.872,
+      "durationSec": 3.264,
+      "endSec": 15.136
+    },
+    {
+      "id": "line_05_lever",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 5,
+      "text": "Lift the back, and the tab pivots on a rivet, like a lever.",
+      "wavFile": "line_05_lever.wav",
+      "startSec": 15.256,
+      "durationSec": 3.264,
+      "endSec": 18.52
+    },
+    {
+      "id": "line_06_score",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 6,
+      "text": "The nose presses down on a scored line, cut thin into the metal.",
+      "wavFile": "line_06_score.wav",
+      "startSec": 18.64,
+      "durationSec": 4.2,
+      "endSec": 22.84
+    },
+    {
+      "id": "line_07_hinge",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 7,
+      "text": "The panel tears along the cut and folds in on a hinge.",
+      "wavFile": "line_07_hinge.wav",
+      "startSec": 22.96,
+      "durationSec": 3.24,
+      "endSec": 26.2
+    },
+    {
+      "id": "line_08_ecology",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 8,
+      "text": "They called it the ecology tab. Within a decade it was everywhere.",
+      "wavFile": "line_08_ecology.wav",
+      "startSec": 26.32,
+      "durationSec": 4.032,
+      "endSec": 30.352
+    },
+    {
+      "id": "line_09_close",
+      "speaker": "narrator",
+      "kind": "narration",
+      "beat": 9,
+      "text": "So the can is built to keep its own litter.",
+      "wavFile": "line_09_close.wav",
+      "startSec": 30.472,
+      "durationSec": 2.472,
+      "endSec": 32.944
+    }
+  ]
+}

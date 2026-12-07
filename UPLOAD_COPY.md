@@ -905,3 +905,44 @@ That seam is where two pieces of felt meet. The rubber core has no seam you can 
 ```
 
 ---
+## Episode 21: The Tab That Will Not Come Off
+
+- **File video**: `21_stay_on_tab/21_stay_on_tab.mp4` (1080x1920, 30 fps, ±33 detik)
+- **Cover**: `21_stay_on_tab/cover_1080p.jpg`
+- **Jam Upload Disarankan (WIB)**: `19.00 WIB` (utama), atau `07.00 WIB` / `23.30 WIB`
+
+### YouTube Shorts
+- **Title**:
+```text
+The Tab on a Can Is Fixed On Purpose
+```
+- **Description**:
+```text
+That tab on your drink can never comes off, and that is not a manufacturing accident. Before 1975 the ring pull tore away with the opening, and the tabs ended up on beaches, in car parks and under bare feet. Daniel Cudzik, at Reynolds Metals, filed a tab that stayed attached: it pivots on a rivet, its nose presses on a panel that has been scored with a shallow cut, and the metal tears along that line. An unscored bridge left at one end works as a hinge, so the panel folds into the can instead of leaving it. It was nicknamed the ecology tab, and within about a decade it had replaced the detachable ring. The patent even spells out the problem it was solving: a severed tab carelessly discarded is litter, and a hazard to bare feet.
+
+#hiddendesign #engineering #everydayobjects #design #shorts
+```
+- **Tags**:
+```text
+stay on tab, pull tab history, ecology tab, soda can design, why can tabs dont come off, daniel cudzik, hidden design, everyday objects, kubiklore, shorts
+```
+- **Pinned Comment**:
+```text
+The score line is not a hole - it is a shallow groove pressed into the lid, so the metal tears exactly where the tool wants it to.
+```
+
+### Instagram Reels & Facebook Reels
+- **Caption / Description**:
+```text
+Two lessons in one lid: a lever on a rivet, and a tear line that cannot wander. The tab stays because the litter was the problem.
+
+#hiddendesign #design #everydayobjects #engineering #reels
+```
+
+### TikTok
+- **Description**:
+```text
+The tab is a lever on a rivet, and the score line decides where it tears. #hiddendesign #design #learnontiktok #shorts
+```
+
+---
